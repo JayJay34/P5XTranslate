@@ -836,6 +836,7 @@ PALACE 7
 讓粕田改心=Change Kasuda's heart
 探索{{A}}主塔=Explore {{A}}'s Main Tower
 探索數據海=Explore Data Sea
+讓計屋改心=Change Keiya's heart
 
 粉絲數=Fans
 拉麵Amigo=Ramen Amigos
@@ -857,6 +858,7 @@ r:"^磨<color\=#ff0000ff>我</color>痛神社記者$"="D<color\=#ff0000ff>i</col
 r:"^熱<color\=#ff0000ff>情</color>的粉絲$"="P<color\=#ff0000ff>a</color>ssionate Fans"
 r:"^電<color\=#ff0000ff>子</color>阻擋門$"="E<color\=#ff0000ff>l</color>ectric Gate"
 r:"^黑<color\=#ff0000ff>暗</color>區域$"="D<color\=#ff0000ff>a</color>rk Area"
+r:"^確<color\=#ff0000ff>定</color>要前進嗎$"="P<color\=#ff0000ff>r</color>oceed?"
 
 粉絲：=Fans:
 當前許可權等級：=Permission:
@@ -1977,14 +1979,14 @@ r:"^使所有怪盜暴露冰屬性弱點；並對其添加(\d+)層『威懾值�
 
 馭使洋流的幽影=Current Command
 惡意湧動的凝視=Malignant Gaze
-r:"^對1名敵人造成冰凍屬性傷害，目標『威懾值』層數越高，技能傷害越高；若目標有(\d+)層以上『威懾值』則驅散所有『威懾值』使其陷入『恐慌』狀態。『恐慌』：無法行動，持續(\d+)回合。$"="Deal Ice damage to 1 foe, increase skill damage based on target's [Intimidation Points]. If target has $1 or more [Intimidation Points], dispel all [Intimidation Points] and inflict [Panic]. [Panic]: Unable to act for $2 turns."
+r:"^對1名敵人造成冰凍屬性傷害，目標『威懾值』層數越高，技能傷害越高；若目標有(\d+)層以上『威懾值』則驅散所有『威懾值』使其陷入『恐慌』狀態。『恐慌』：無法行動，持續(\d+)回合。$"="Deal Ice damage to 1 foe, increase Skill Damage based on target's [Intimidation Points]. If target has $1 or more [Intimidation Points], dispel all [Intimidation Points] and inflict [Panic]. [Panic]: Unable to act for $2 turns."
 潛於深海的巨刃=Leviathan Slam
 r:"^對所有敵人造成物理屬性傷害，並使目標防禦力大幅降低，持續(\d+)回合。$"="Deal Ice damage to all foes. Heavily decrease targets' DEF. Lasts for $1 turns."
 
 驚濤駭浪=Raging Maelstrom
 r:"^對所有敵人造成(\d+)次物理傷害，並對其添加(\d+)層『威懾值』。『威懾值』：造成傷害降低(\d+%)，受到傷害\+(\d+%)，最多疊加(\d+)層；擁有者自身使用{{A}}技能造成傷害時可消除(\d+)層。$"="Deal Phys damage to all foes ($1 hits), then inflict targets with $2 [Intimidation Points]. [Intimidation Points]: Decrease DMG Dealt by $3 and increase DMG Taken by $4. Stacks up to $5 times. Clear $6 stack after dealing damage with a {{A}} skill."
 無盡苦痛=Endless Suffering
-對所有敵人造成冰凍屬性傷害，目標『威懾值』層數越高，技能傷害越高。=Deal Ice damage to all foes. Increase skill damage based on targets' [Intimidation Points].
+對所有敵人造成冰凍屬性傷害，目標『威懾值』層數越高，技能傷害越高。=Deal Ice damage to all foes. Increase Skill Damage based on targets' [Intimidation Points].
 向著深淵沉淪=Abyssal Descent
 r:"^自身獲得(\d+)層『狂暴』。『狂暴』：造成的最終傷害永久提升(\d+%)，最多可疊加(\d+)層。$"="Grant user $1 [Frenzy] stack. [Frenzy]: Permanently increase Final DMG by $2. Stacks up to $3 times."
 	
@@ -2162,6 +2164,7 @@ sr:"^<color\=#FF0000>(.*)</color>被選為「惡役」……$"="<color\=#FF0000>
 PALACE 7 BOSS 2
 ----------
 試著擊敗{{A}}=Try to defeat {{A}}
+嘗試擊敗{{A}}=Try to defeat {{A}}
 幫助{{A}}恢復清醒=Return {{A}} to her senses
 儘快擊殺製造出的心相=Defeat the Aspects as soon as possible
 擊敗所有{{A}}=Defeat all {{A}}
@@ -2181,11 +2184,19 @@ r:"^神<color\=#000000>的</color>掌控$"="D<color\=#000000>i</color>vine Contr
 成功驅散了敵人的增益效果=Removed foes' buff
 成功驅散了同伴的負面效果=Removed allies' debuff
 
+姐姐{{C}}的死亡是{{A}}難以直面的傷痛，在{{B}}的刺激下，她心中的仇恨被徹底引燃……={{C}}'s death is a wound {{A}} cannot bring herself to face. Provoked by {{B}}, the hatred in her heart is fully ignited...
+r:"^對1名敵人造成詛咒屬性傷害。\n如果敵人帶有『罪』則將施加(\d+)層『罪業』，並將敵人身上的『罪業』層數複製給其他帶有『罪』的敵人。\n敵人身上帶有『罪業』時本次傷害提高(\d+%)。\n『罪業』：防禦降低，持續(\d+)回合，最多疊加至(\d+)層。$"="Deal Curse damage to 1 foe.\nIf the target has [Sin], inflict $1 [Bad Karma] stacks, then copy target's [Bad Karma] stacks to other foes with [Sin].\nIf the target has [Bad Karma], increase this damage by $2.\n[Bad Karma]: Decrease DEF for $3 turns. Stacks up to $4 times."
+r:"^使所有我方全適應性變成“反”並使反傷比例由(\d+%)提升至(\d+%)，持續(\d+)回合，{{A}}下次行動或反彈1次技能的全部傷害後消失。\n反彈傷害時若敵方帶有『罪』，還會為敵方施加(\d+)層『罪業』。\n該反彈效果對於部分傷害無法無效化其附帶的負面效果。$"="Change all allies' affinities to [Repel] and increase Repel ratio from $1 to $2 for $3 turns. Lose this effect at the start of Aran's next turn or after repelling 1 skill damage. \nWhen repelling damage, if foes have [Sin], inflict $4 [Bad Karma] stacks. \nThis Repel effect does not nullify certain debuff effects from certain damage."
+r:"^{{A}}選擇(\d+)個敵方目標，分別為其施加『罪』，可重複選擇同一目標。\n再次施放：重新選擇『罪』的對象。\n該技能不佔用回合，但每回合僅能施放1次。\n『罪』的傳導效果獲得增幅。$"="Select $1 foes and inflict [Sin] on them (can select the same target).\nReactivate: Change [Sin]'s targets.\nAfter using this skill, Aran can use other skills.\nIncrease [Sin]'s Transfer Effect Amp."
+r:"^對1名敵人造成詛咒屬性傷害。\n如果敵人身上帶有『罪』則使其受HIGHLIGHT的傷害提升一定百分比，持續(\d+)回合，並將該效果複製給其他帶有『罪』的敵人。$"="Deal Curse damage to 1 foe.\nIf foes have [Sin], increase their HIGHLIGHT DMG Taken. Lasts for $1 turns. Copy this effect to other foes with [Sin]."
+r:"^<color\=#FF0000>{{A}}</color>適應性變為全屬性“反”，反彈1次傷害後解除。$"="<color\=#FF0000>{{A}}</color> change all allies' affinities to [Repel], removed after repelling damage once."
+
 心相·晦暗=Aspect of Darkness
 心相·濁明=Aspect of Turbidity
-{{A}}刺激自己的慾望至暴走，以湧動著「{{B}}」之欲的心靈鎧甲覆蓋全身，呈現出宛若神明的形態。={{A}} stimulates his desires until they go berserk, covering his body in mental armor surging with the envious desire and taking on a form that seems almost divine.
+{{A}}刺激自己的慾望至暴走，以湧動著「{{B}}」之欲的心靈鎧甲覆蓋全身，呈現出宛若神明的形態。={{A}} stimulates his desire until they go berserk, covering his body in mental armor surging with envious desire and taking on a form that seems almost divine.
 心靈力量的具象化，飽含著令人不安的負面慾望。=A manifestation of mental power, brimming with unsettling negative desire.
 心靈力量的具象化，用明亮正常的面貌偽裝自身。=A manifestation of mental power, disguising itself with a bright and normal appearance.
+出沒於{{A}}內的異形陰影，形態恐怖，極度危險，據說能夠對現實中的人類慾望產生某種影響，但其目的和來源至今不詳。=A grotesque Shadow that prowls {{A}}, horrifying in form and extremely dangerous. It is said to exert some influence over human desires in reality, but its purpose and origin remain unknown to this day.
 
 {{A}}心相=Aspect of {{A}}
 r:"^製造出『心相·晦暗』。『心相·晦暗』死亡時會轉化為『心相·濁明』。『心相·晦暗』及『心相·濁明』會在自身回合結束時使{{A}}獲得(\d+)層『心相能量』。$"="Create [Aspect of Darkness]. When [Aspect of Darkness] is defeated, convert into [Aspect of Turbidity]. At the end of [Aspect of Darkness] and [Aspect of Turbidity]'s turn, grant {{A}} $1 [Aspect Energy] stack."
@@ -4345,6 +4356,7 @@ r:"^1、進入戰鬥時，{{B}}會召喚4個隨從與之並肩作戰，{{B}}與�
 
 r:"^戰鬥開始時，{{A}}給所有敵方添加(\d+)層「黑祭烙印」。「黑祭烙印」：獲得護盾後驅散並獲得「黑祭賜火」，使其造成的最終傷害提升(\d+%)。$"="At the start of battle, {{A}} will inflict all foes with $1 [Ritual Brand] stack. [Ritual Brand]: After gaining a Shield, remove this effect and grant [Ritual Fire], increasing their Final DMG Dealt by $2."
 黑祭烙印=Ritual Brand
+獲得護盾後驅散並獲得「黑祭賜火」=After gaining a Shield, \nremove this effect and grant [Ritual Fire]
 黑祭賜火=Ritual Fire
 r:"^黑<color\=#000000>祭</color>烙印$"="R<color\=#000000>i</color>tual Brand"
 r:"^黑<color\=#000000>祭</color>賜火$"="R<color\=#000000>i</color>tual Fire"
