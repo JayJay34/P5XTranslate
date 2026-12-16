@@ -620,9 +620,9 @@ Dragon Slayer
 r:"^對所有敵人造成<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的物理屬性傷害。若自身沒有「龍血」狀態，給予自身「龍血」。若自身處於「龍血」狀態，則強化「龍血」狀態並刷新持續時間。$"="Deal <color\=#fffc40>$1</color> ATK Phys damage to all foes. If you don't have [Dragon Blood], gain [Dragon Blood]. If you have [Dragon Blood], boost [Dragon Blood] and refresh its duration."
 
 Hassou Tobi
-r:"^對全體敵人造成8段<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的物理屬性傷害，每有1個敵人，該技能傷害提升(\d+%)，最多提升(\d+%)。$"="Deal <color\=#fffc40>$1</color> ATK Phys damage to all foes 8 times. For every 1 foe, increase skill damage by $2, up to $3."
-r:"^對所有敵人造成(\d+)次<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的物理屬性傷害。$"="Deal <color\=#fffc40>$2</color> ATK Phys damage to all foes $1 times."
-r:"^(\d+)~(\d+)次物理$"="$1~$2 times Phys"
+r:"^對全體敵人造成(\d+)段<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的物理屬性傷害，每有1個敵人，該技能傷害提升(\d+%)，最多提升(\d+%)。$"="Deal Phys damage to all foes equal to <color\=#fffc40>$2</color> of ATK ($1 hits). For every foe, increase Skill Damage by $3, up to $4."
+r:"^對所有敵人造成(\d+)次<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的物理屬性傷害。$"="Deal Phys damage to all foes equal to <color\=#fffc40>$2</color> of ATK ($1 hits)."
+r:"^(\d+)~(\d+)次物理$"="$1-$2 times Phys"
 
 Divine Providence
 r:"^對1名敵人造成(\d+)次<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的物理屬性傷害。\n根據同伴累計消耗「豐穰之賜」的層數，提高本次技能的傷害，每層提高<color\=#fffc40>(\d+\.\d+%)</color>，上限<color\=#fffc40>(\d+\.\d+%)</color>。\n使目標陷入「枯兆」狀態：下次受到帶有「豐穰之賜」的怪盜攻擊後，{{A}}進行追加攻擊，傷害值為本次怪盜的攻擊傷害的(\d+%)。$"="Deal Phys damage to 1 foe equal to <color\=#fffc40>$2</color> of ATK ($1 hits). \nIncrease this skill's damage by <color\=#fffc40>$3</color> based on spent [Gift of Abundance] stacks (up to <color\=#fffc40>$4</color>).\nInflict [Blight Omen]: After the next attack from a Thief with [Gift of Abundance], {{A}} will deal damage equal to $5 of that Thief's attack damage."
@@ -645,10 +645,10 @@ Riot Gun
 r:"^對所有敵人造成<color\=#fffc40>(\d+\.\d+%)</color>攻擊點射擊屬性傷害，命中率降低(\d+%)$"="Deal Gun damage to all foes equal to <color\=#FFFF00>$1</color> of ATK. Decrease Accuracy by $3."
 
 Janosik
-r:"^對1名敵人造成<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的射擊屬性傷害，有(\d+%)的固定機率使敵人獲得『瞄準』:使敵人的防禦力降低<color\=#fffc40>(\d+\.\d+%)</color>，效果持續(\d+)回合。\n<b><size\=28><color\=#024068>撞針高速撞擊子彈並引爆火藥，硝煙中射出的致命一擊造成屬性傷害。若敵方處於瞄準狀態，則傷害提升。</color></size></b>$"="Deal <color\=#fffc40>$1</color> ATK Gun damage to 1 foe, with a $2 fixed chance to inflict the foe with [Marked]: Decrease DEF by <color\=#fffc40>$3</color> for $4 turns.\n<b><size\=28><color\=#024068>The firing pin strikes the bullet at high speed and detonates the gunpowder, firing a deadly shot through the smoke that deals Gun damage. Increase damage if the enemy is Marked.</color></size></b>"
-r:"^對1名敵人造成<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的射擊屬性傷害，有(\d+%)的固定機率使敵人獲得『瞄準』:使敵人的防禦力降低<color\=#fffc40>(\d+\.\d+%)</color>，效果持續(\d+)回合。$"="Deal <color\=#fffc40>$1</color> ATK Gun damage to 1 foe, with a $2 fixed chance to inflict the foe with [Marked]: Decrease DEF by <color\=#fffc40>$3</color> for $4 turns."
+r:"^對1名敵人造成<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的射擊屬性傷害，有(\d+%)的固定機率使敵人獲得『瞄準』:使敵人的防禦力降低<color\=#fffc40>(\d+\.\d+%)</color>，效果持續(\d+)回合。\n<b><size\=28><color\=#024068>撞針高速撞擊子彈並引爆火藥，硝煙中射出的致命一擊造成屬性傷害。若敵方處於瞄準狀態，則傷害提升。</color></size></b>$"="Deal Gun damage to 1 foe equal to <color\=#fffc40>$1</color> of ATK, $2 fixed chance to inflict the foe with [Marked]: Decrease DEF by <color\=#fffc40>$3</color> for $4 turns.\n<b><size\=28><color\=#024068>The firing pin strikes the bullet at high speed and detonates the gunpowder, firing a deadly shot through the smoke that deals Gun damage. Increase damage if the enemy is Marked.</color></size></b>"
+r:"^對1名敵人造成<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的射擊屬性傷害，有(\d+%)的固定機率使敵人獲得『瞄準』:使敵人的防禦力降低<color\=#fffc40>(\d+\.\d+%)</color>，效果持續(\d+)回合。$"="Deal Gun damage to 1 foe equal to <color\=#fffc40>$1</color> of ATK, $2 fixed chance to inflict the foe with [Marked]: Decrease DEF by <color\=#fffc40>$3</color> for $4 turns."
 
-r:"^對所有敵人造成(\d+)段<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的射擊屬性傷害，若場上存在具有『瞄準』的敵人，則該技能的攻擊力提升<color\=#fffc40>(\d+\.\d+%)</color>，暴擊效果提升<color\=#fffc40>(\d+\.\d+%)</color>。\n<b><size\=28><color\=#024068>斧槍捕捉到敵影的瞬間，時間仿佛停了半刻，魚貫而出的子彈無情地貫穿敵人，對敵方群體造成多段傷害。</color></size></b>$"="Deal <color\=#fffc40>$2</color> ATK Gun damage to all foes $1 times. If there is a foe with [Marked], increase skill ATK by <color\=#fffc40>$3</color> and Crit DMG by <color\=#fffc40>$4</color>.\n<b><size\=28><color\=#024068>The moment the Axe Gun catches the shadow of a foe, time seems to stop for a moment, and the bullets that come out of the Axe Gun mercilessly penetrate the foe, dealing multiple damage to the foe group.</color></size></b>"
+r:"^對所有敵人造成(\d+)段<color\=#fffc40>(\d+\.\d+%)</color>攻擊力的射擊屬性傷害，若場上存在具有『瞄準』的敵人，則該技能的攻擊力提升<color\=#fffc40>(\d+\.\d+%)</color>，暴擊效果提升<color\=#fffc40>(\d+\.\d+%)</color>。\n<b><size\=28><color\=#024068>斧槍捕捉到敵影的瞬間，時間仿佛停了半刻，魚貫而出的子彈無情地貫穿敵人，對敵方群體造成多段傷害。</color></size></b>$"="Deal Gun damage to all foes equal to <color\=#fffc40>$2</color> of ATK ($1 hits). If there is a foe with [Marked], increase skill ATK by <color\=#fffc40>$3</color> and Crit DMG by <color\=#fffc40>$4</color>.\n<b><size\=28><color\=#024068>The moment the Axe Gun catches the shadow of a foe, time seems to stop for a moment, and the bullets that come out of the Axe Gun mercilessly penetrate the foe, dealing multiple damage to foes.</color></size></b>"
 
 --- Fire ---
 
