@@ -321,7 +321,7 @@ Dragon Slayer
 r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的物理屬性傷害。若自身沒有「龍血」狀態，給予自身「龍血」。若自身處於「龍血」狀態，則強化「龍血」狀態並刷新持續時間。$"="Deal $1 ATK Phys damage to <color\=#FFFF00>all</color> foes. If you don't have [Dragon Blood], gain [Dragon Blood]. If you have [Dragon Blood], boost [Dragon Blood] and refresh its duration."
 
 Hassou Tobi
-r:"^對<color\=#FFFF00>所有</color>敵人造成8次(\d+\.\d+%)攻擊力的物理屬性傷害，技能傷害隨敵人數量提升。$"="Deal $1 ATK Phys damage to <color\=#FFFF00>all</color> foes 8 times, increase skill damage based on the number of foes."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+)次(\d+\.\d+%)攻擊力的物理屬性傷害，技能傷害隨敵人數量提升。$"="Deal Phys damage to <color\=#FFFF00>all</color> all foes equal to $2 of ATK ($1 hits). Increase Skill Damage based on the number of foes."
 
 Divine Providence
 r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+)次(\d+\.\d+%)攻擊力的物理屬性傷害。\n根據同伴累計消耗「豐穰之賜」的層數，提高本次技能的傷害，每層提高(\d+\.\d+%)，上限(\d+\.\d+%)。\n使目標陷入「枯兆」狀態：下次受到帶有「豐穰之賜」的怪盜攻擊後，{{A}}進行追加攻擊，傷害值為本次怪盜的攻擊傷害的(\d+%)。$"="Deal Phys damage to <color\=#FFFF00>1</color> foe equal to $2 of ATK ($1 hits). \nIncrease this skill's damage by $3 based on spent [Gift of Abundance] stacks (up to $4).\nInflict [Blight Omen]: After the next attack from a Thief with [Gift of Abundance], {{A}} will deal damage equal to $5 of that Thief's attack damage."
@@ -337,8 +337,8 @@ r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬�
 r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+)次(\d+\.\d+%)攻擊力的射擊屬性傷害，暴擊率提升(\d*\.?\d+%)，命中率降低(\d*\.?\d+%).$"="Deal Gun damage to <color\=#FFFF00>all</color> foes equal to $2 of ATK ($1 hits). Increase Crit Rate by $3, and decrease Accuracy by $4."
 
 Janosik
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害，(\d+%)固定機率使敵人獲得『瞄準』。$"="Deal $1 ATK Gun damage to <color\=#FFFF00>1</color> foe with a $2 fixed chance to inflict [Mark]."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+)段(\d+\.\d+%)攻擊力的射擊屬性傷害，若場上存在被瞄準的敵人則該技能攻擊力提升(\d+\.\d+%)，暴擊效果提升(\d+\.\d+%)。$"="Deal $2 ATK Gun damage to <color\=#FFFF00>all</color> foes $1 times. If there is a foe with [Mark], increase skill ATK by $3 and Crit DMG by $4."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害，(\d+%)固定機率使敵人獲得『瞄準』。$"="Deal Gun damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK, $2 fixed chance to inflict [Mark]."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+)段(\d+\.\d+%)攻擊力的射擊屬性傷害，若場上存在被瞄準的敵人則該技能攻擊力提升(\d+\.\d+%)，暴擊效果提升(\d+\.\d+%)。$"="Deal Gun damage to <color\=#FFFF00>all</color> foes equal to $2 of ATK ($1 hits). If there is a foe with [Mark], increase skill ATK by $3 and Crit DMG by $4."
 
 //Seth
 r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害，暴擊時額外造成1點倒地值傷害。$"="Deal $1 ATK Gun damage to <color\=#FFFF00>1</color> foe. If this skill crits, decrease an additional Down Points."
@@ -507,7 +507,7 @@ r:"^吸收<color\=#FFFF00>1名</color>敵人(.*)點精力值。$"="Drain $1 SP f
 r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害，並吸取少量生命值。$"="Deal $1 ATK Almighty damage to <color\=#FFFF00>1</color> foe and drain a small amount of HP."
 
 Carnage Allure
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害，(\d+\.\d+%)攻擊力的詛咒屬性傷害。進化後，對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害，(\d+\.\d+%)攻擊力的對應屬性傷害。$"="Deal $1 ATK Almighty damage and $2 ATK Curse damage to <color\=#FFFF00>all</color> foes. After evolving, deals $3 ATK Almighty damage and $4 ATK Elemental damage to <color\=#FFFF00>all</color> foes."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害，(\d+\.\d+%)攻擊力的詛咒屬性傷害。進化後，對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害，(\d+\.\d+%)攻擊力的對應屬性傷害。$"="Deal $1 ATK Almighty damage and $2 ATK Curse damage to <color\=#FFFF00>all</color> foes. After evolving, deal Almighty damage equal to $3 of ATK and Elemental damage equal to $4 of ATK to <color\=#FFFF00>all</color> foes."
 
 Universal Annihilation
 r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害，使所有敵人受到傷害提升(\d+\.\d+%)，持續(\d+)回合，倒地易傷提升(\d+\.\d+%)，持續(\d+)回合。主動釋放時無視適應性削減目標(\d+)點倒地值。主動釋放冷卻時間：(\d+)個非額外回合。\n被動效果：其他同伴造成倒地時，自動釋放該技能。$"="Deal Almighty damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK. Increase all foes' DMG Taken by $2 for $3 turns and Downed DMG Taken by $4 for $5 turn. If this skill is selected and used, decrease Down Points of all targets by $6 regardless of affinities.\nCooldown Time: $7 turns (does not count Extra Actions).\nPassive: When other allies knocked down a foe, automatically activate this skill."
@@ -699,43 +699,43 @@ r:"^有(\d+\.\d+%)基礎機率使<color\=#FFFF00>1名</color>敵人陷入狂怒�
 --- Passives ---
 
 --- Wonder HIGHLIGHT ---
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的物理屬性傷害。$"="Deal $1 ATK Phys damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害。$"="Deal $1 ATK Gun damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的火焰屬性傷害。$"="Deal $1 ATK Fire damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的冰凍屬性傷害。$"="Deal $1 ATK Ice damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的電擊屬性傷害。$"="Deal $1 ATK Elec damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的疾風屬性傷害。$"="Deal $1 ATK Wind damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的念動屬性傷害。$"="Deal $1 ATK Psy damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的核熱屬性傷害。$"="Deal $1 ATK Nuke damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的祝福屬性傷害。$"="Deal $1 ATK Bless damage to <color\=#FFFF00>1</color> foe."
-r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的詛咒屬性傷害。$"="Deal $1 ATK Curse damage to <color\=#FFFF00>1</color> foe."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的物理屬性傷害。$"="Deal Phys damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害。$"="Deal Gun damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的火焰屬性傷害。$"="Deal Fire damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的冰凍屬性傷害。$"="Deal ce damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的電擊屬性傷害。$"="Deal Elec damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的疾風屬性傷害。$"="Deal Wind damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的念動屬性傷害。$"="Deal Psy damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的核熱屬性傷害。$"="Deal Nuke damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的祝福屬性傷害。$"="Deal Bless damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
+r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的詛咒屬性傷害。$"="Deal Curse damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK."
 
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的物理屬性傷害。$"="Deal $1 ATK Phys damage to <color\=#FFFF00>all</color> foes."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害。$"="Deal $1 ATK Gun damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的火焰屬性傷害。$"="Deal $1 ATK Fire damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的冰凍屬性傷害。$"="Deal $1 ATK Ice damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的電擊屬性傷害。$"="Deal $1 ATK Elec damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的疾風屬性傷害。$"="Deal $1 ATK Wind damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的念動屬性傷害。$"="Deal $1 ATK Psy damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的核熱屬性傷害。$"="Deal $1 ATK Nuke damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的祝福屬性傷害。$"="Deal $1 ATK Bless damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的詛咒屬性傷害。$"="Deal $1 ATK Curse damage to <color\=#FFFF00>all</color> foe."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害。$"="Deal $1 ATK Almighty damage to <color\=#FFFF00>all</color> foes."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的物理屬性傷害。$"="Deal Phys damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害。$"="Deal Gun damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的火焰屬性傷害。$"="Deal Fire damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的冰凍屬性傷害。$"="Deal Ice damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的電擊屬性傷害。$"="Deal Elec damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的疾風屬性傷害。$"="Deal Wind damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的念動屬性傷害。$"="Deal Psy damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的核熱屬性傷害。$"="Deal Nuke damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的祝福屬性傷害。$"="Deal Bless damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的詛咒屬性傷害。$"="Deal Curse damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害。$"="Deal Almighty damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK."
 
-r:"^使<color\=#FFFF00>所有</color>同伴獲得(\d+\.\d+%)攻擊力\+(\d+)的護盾，效果持續(\d+)回合。$"="Grant <color\=#FFFF00>all</color> allies $1 + $2 ATK Shield for $3 turns."
-r:"^使<color\=#FFFF00>所有</color>同伴造成的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Increase <color\=#FFFF00>all</color> allies $1 DMG Dealt for $2 turns."
+r:"^使<color\=#FFFF00>所有</color>同伴獲得(\d+\.\d+%)攻擊力\+(\d+)的護盾，效果持續(\d+)回合。$"="Grant <color\=#FFFF00>all</color> allies a Shield equal to $1 of ATK + $2 for $3 turns."
+r:"^使<color\=#FFFF00>所有</color>同伴造成的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Increase <color\=#FFFF00>all</color> allies' DMG Dealt by $1 for $2 turns."
 
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的物理屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Phys damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Gun damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的火焰屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Fire damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的冰凍屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Ice damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的電擊屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Elec damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的疾風屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Wind damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的念動屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Psy damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的核熱屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Nuke damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的祝福屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Bless damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的詛咒屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Curse damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
-r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal $1 ATK Almighty damage to <color\=#FFFF00>all</color> foes and increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的物理屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Phys damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的射擊屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Gun damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的火焰屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Fire damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的冰凍屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Ice damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的電擊屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Elec damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的疾風屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Wind damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的念動屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Psy damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的核熱屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Nuke damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的祝福屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Bless damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的詛咒屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Curse damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
+r:"^對<color\=#FFFF00>所有</color>敵人造成(\d+\.\d+%)攻擊力的萬能屬性傷害，並使其受到的傷害提升(\d+\.\d+%)，效果持續(\d+)回合。$"="Deal Almighty damage to <color\=#FFFF00>all</color> foes equal to $1 of ATK, increase their DMG Taken by $2 for $3 turns."
 
 r:"^對<color\=#FFFF00>1名</color>敵人造成(\d+\.\d+%)攻擊力的冰凍屬性傷害，自身獲得「告諭」。\n「告諭」：自身透過{{B}}釋放{{A}}技能時，消耗「告諭」額外使所有同伴攻擊力提升(\d+\.\d+%)、傷害提升(\d+\.\d+%)，持續(\d+)回合。$"="Deal Ice damage to <color\=#FFFF00>1</color> foe equal to $1 of ATK. User gains [Divine Oracle].\n[Divine Oracle]: When using a {{A}} skill with {{B}}, spend [Divine Oracle] to increase all allies' ATK by <color\=#fffc40>$2</color> and DMG Bonus by <color\=#fffc40>$3</color>. Lasts for $4 turns."
 
