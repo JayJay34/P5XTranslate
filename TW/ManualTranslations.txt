@@ -4225,6 +4225,7 @@ r:"^己方行動次數：(\d+)$"="Number of Actions: $1"
 r:"^所有敵人最大生命值提升(\d+(.\d+)?(%)?)$"="Increase all foes' Max HP by $1"
 r:"^所有敵人攻擊力提升(\d+(.\d+)?(%)?)$"="Increase all foes' ATK by $1"
 r:"^所有敵人防禦力提升(\d+(.\d+)?(%)?)$"="Increase all foes' DEF by $1"
+r:"^所有敵人造成傷害提升(\d+(.\d+)?(%)?)$"="Increase all foes' DMG Dealt by $1"
 r:"^所有敵人受到傷害降低(\d+(.\d+)?(%)?)$"="Decrease all foes' DMG Taken by $1"
 
 終末難度=Apocalypse Difficulty
@@ -4246,11 +4247,14 @@ r:"^行動總次數：(\d+)$"="Total Actions: $1"
 挑戰次數已用盡，重置次數前無法繼續挑戰。=Used all challenge attempts, reset to challenge again.
 當前首領已被擊敗，無法繼續挑戰。=Defeated the boss, cannot continue challenge.
 
+r:"^(\d+)~(\d+)張$"="$1-$2"
+每次獲得乘車券=Tickets obtained
 探索里程=<size\=20>Explore Mileage</size>
 達到=<size\=20>Reach</size>
 可挑戰=<size\=20>to Challenge</size>
 擁有祝福=Blessings
 花朵=Flowers
+乘車券=Tickets
 未知之數=Unknown Number
 預言之數=Prophecy Number
 預言之數☆=Prophecy Number ☆
@@ -4269,24 +4273,36 @@ r:"^行動總次數：(\d+)$"="Total Actions: $1"
 戰鬥遭遇=Encounter
 無戰鬥獎勵=No Combat Rewards
 戰勝前置路線首領後解鎖。=Unlock after defeating the boss of the previous route.
-r:"^重置路線會<color\=#ff3b37>清空當前線路里程進度</color>且<color\=#ff3b37>不會返還</color>消耗的道具。\n是否重置？$"="Reset route will <color\=#ff3b37>clear the current route progress</color> and <color\=#ff3b37>will not refund</color> consumed itmes.\nAre you sure?"
+重置路線會<color\=#ff3b37>清空當前線路里程進度</color>且<color\=#ff3b37>不會返還</color>消耗的道具。\n是否重置？=Reset route will <color\=#ff3b37>clear the current route progress</color> and <color\=#ff3b37>will not refund</color> spent itmes.\nProceed?
+重置會<color\=#ff3b37>清空線路里程進度</color>且<color\=#ff3b37>不返還</color>消耗的道具。\n是否重置當前線路？=Reset route will <color\=#ff3b37>clear route progress</color> and <color\=#ff3b37>will not refund</color> spent items.\nProceed?
 前進所需的未知之數數量不足。=Insufficient Unknown Number.
 前進所需的預言之數數量不足。=Insufficient Prophecy Number.
 自動投擲已取消。=Automatic throws have been canceled.
 『花朵』\n參與{{A}}的骰子大冒險活動獲得，可與{{A}}交換稀有道具獎勵。=<size\=23>[Flowers]\nObtained from {{A}}'s Dice Adventure,\ncan be exchanged with {{A}} for items.</size>
-r:"^『未知之數』\n透過挑戰「(.*)」關卡獲得，每次會投擲出隨機的行進點數。活動期間內，每天登入後自動獲得(\d+)個。$"="<size\=30>[Unknown Number]\nGained from Cross Fate, \ncan be used to roll random dice numbers, gain $2 daily.</size>"
-r:"^『預言之數』\n完成「行動總結」中的目標後獲得，可投擲出指定的行進點數。活動期間內，每天登入後自動獲得(\d+)個。$"="<size\=30>[Prophecy Number]\nGained from Action Summary, \ncan be used to roll a specific dice number, gain $1 daily.</size>"
+r:"^『預言之數』\n完成「行動總結」中的目標後獲得，可投擲出指定的行進點數。活動期間內，每天登入後自動獲得(\d+)個。$"="<size\=28>[Prophecy Number]\nGained from Action Summary, \ncan be used to roll a specific dice number, gain $1 daily.</size>"
+r:"^『預言之數』\n可投擲出指定的行進點數。\n獲取途徑：\n「往昔的殘響」活動期間，\n每日登入自動獲得(\d+)個。\n完成「目標」後獲得。$"="<size\=28>[Prophecy Number]\nCan be used to roll a specific dice number.\nGain $1 daily during the [Past Echoes] event, gain from [Goals].</size>"
+r:"^『未知之數』\n透過挑戰「(.*)」關卡獲得，每次會投擲出隨機的行進點數。活動期間內，每天登入後自動獲得(\d+)個。$"="<size\=28>[Unknown Number]\nGained from Cross Fate, \ncan be used to roll random dice numbers, gain $2 daily.</size>"
+r:"^『未知之數』\n投擲後隨機決定行進點數。\n獲取途徑：\n「往昔的殘響」活動期間，\n每日登入自動獲得(\d+)個。\n完成「{{A}}物語」後獲得。$"="<size\=28>[Unknown Number]\nCan be used to roll random dice numbers.\nGain $1 daily during the [Past Echoes] event, gain from [{{A}}' Story].</size>"
+『乘車券』\n參與「{{A}}大冒險·狂飆之旅」活動獲得，可在「冒險商店」購買稀有道具獎勵。=<size\=28>[Tickets]\nGained from [{{A}} Adventure: Wild Ride], can be used in [Adventure Shop].</size>
 不限購=No limit
 抵達此地點可獲得<color\=#FFD145>少量花朵獎勵</color>。=Reach this location to gain <color\=#FFD145>Little Flowers</color>.
 抵達此地點可獲得<color\=#FFD145>大量花朵獎勵</color>。=Reach this location to gain <color\=#FFD145>Many Flowers</color>.
+抵達此地點可獲得<color\=#FFD145>少量乘車券</color>獎勵。=Reach this location to gain <color\=#FFD145>Little Tickets</color>.
+抵達此地點可獲得<color\=#FFD145>大量乘車券</color>獎勵。=Reach this location to gain <color\=#FFD145>Many Flowers</color>.
 抵達此地點可獲得<color\=#FFD145>普通星星祝福</color>。=Reach this location to gain <color\=#FFD145>Common Star Blessing</color>.
 抵達此地點可獲得<color\=#FFD145>稀有星星祝福</color>。=Reach this location to gain <color\=#FFD145>Rare Star Blessing</color>.
 抵達此地點可獲得<color\=#FFD145>珍貴星星祝福</color>。=Reach this location to gain <color\=#FFD145>Precious Star Blessing</color>.
+抵達此地點可獲得<color\=#FFD145>普通祝福</color>。=Reach this location to gain <color\=#FFD145>Common Blessing</color>.
+抵達此地點可獲得<color\=#FFD145>稀有祝福</color>。=Reach this location to gain <color\=#FFD145>Rare Blessing</color>.
+抵達此地點可獲得<color\=#FFD145>珍貴祝福</color>。=Reach this location to gain <color\=#FFD145>Precious Blessing</color>.
 抵達此地點會觸發<color\=#FFD145>隨機獎勵事件</color>。=Reach this location will trigger <color\=#FFD145>Random Reward Event</color>.
 抵達此地點會遭遇<color\=#FFD145>投擲點數事件</color>。=Reach this location will encounter <color\=#FFD145>Dice Points Event</color>.
 抵達此地點會瞬殺弱小陰影並獲得<color\=#FFD145>花朵獎勵</color>。=Reach this location will insta-kill weak Shadow and gain <color\=#FFD145>Flowers</color>.
+抵達此地點會瞬殺弱小陰影並獲得<color\=#FFD145>乘車券獎勵</color>。=Reach this location will insta-kill weak Shadow and gain <color\=#FFD145>Tickets</color>.
 抵達此地點需要進行<color\=#FFD145>戰鬥挑戰</color>，勝利後獲得花朵獎勵與隨機祝福。=Reach this location will enter <color\=#FFD145>Combat Challenge</color>, after victory gain Flowers and random Blessings.
 抵達此地點會進行<color\=#FFD145>首領挑戰</color>，勝利後獲得花朵獎勵並解鎖下一路線。=Reach this location will enter <color\=#FFD145>Boss Challenge</color>, after victory gain Flowers and unlock the next route.
+抵達此地點需要進行<color\=#FFD145>戰鬥挑戰</color>，勝利後獲得乘車券與隨機祝福。=Reach this location will enter <color\=#FFD145>Combat Challenge</color>, after victory gain Tickets and random Blessings.
+抵達此地點會進行<color\=#FFD145>首領挑戰</color>，勝利後獲得乘車券並解鎖下一路線。=Reach this location will enter <color\=#FFD145>Boss Challenge</color>, after victory gain Tickets and unlock the next route.
 主角提升=Wonder Buff
 反抗提升=Assassin Buff
 支配提升=Sweeper Buff
@@ -4459,7 +4475,7 @@ r:"^{{A}}剩餘生命值≥(\d+)$"="{{A}} HP Left ≥ $1"
 剩餘生命值：=HP Left:
 通關用時：=Clear Time:
 
-完成章節劇情=Complete the chapter story
+完成章節劇情=Clear the chapter story
 擊敗所有敵人=Defeat all foes
 r:"^通關時，全員血量不低於(\d+%)"="<size\=21>Have no allies below $1 HP when clearing</size>"
 r:"^至少攜帶(\d+)名女性隊員的情況下通關$"="<size\=26>Clear with at least $1 female Thieves</size>"
@@ -6914,6 +6930,7 @@ sr:"^(.*)印記$"="$1's Seal"
 嗔恨的{{A}}=Resentful {{A}}
 深情的{{A}}=Affectionate {{A}}
 浪漫的{{A}}=Romantic {{A}}
+虛張聲勢的{{A}}=Bluffing {{A}}
 {{A}}的{{B}}={{A}}'s {{B}}
 {{A}}的{{B}}、{{A}}的{{B}}={{A}}'s {{B}}, {{A}}'s {{B}}
 {{A}}的{{C}}、{{A}}的{{B}}={{A}}'s {{C}}, {{A}}'s {{B}}
@@ -7074,7 +7091,8 @@ r:"^在一期星盤試煉中，通過至少(\d+)個「紫色監測點」。$"="C
 完成挑戰玩法「{{A}}」挑戰目標後獲得的初級獎勵。=Awarded for completing a challenge goal for the {{A}}.
 
 未竟者的遺願=The Unfinished's Last Wish
-參與「往昔的殘響」活動獲得的限定紀念徽章。=A limited-edition commemorative pin obtained by participating in the "Echoes of the Past" event.
+sr:"^活動徽章。\n參與「(.*)」活動獲得的限定紀念徽章。$"="Event badge.\nA limited-edition commemorative badge from the event [$1]."
+sr:"^參與「(.*)」活動獲得的限定紀念徽章。$"="A limited-edition commemorative badge from the event [$1]."
 
 r:"^(.*)·反抗之魂$"="$1·Soul of Rebellion"
 r:"^(.*)·慾望之火$"="$1·Fire of Desire"
