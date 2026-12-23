@@ -168,7 +168,7 @@ r:"^額外回復生命值(.*)$"="Additionally increase Healing $1"
 傷害額外提升=Increase Damage
 暴擊率額外提升=Increase Crit Rate
 萬能傷害倍率=Almighty Damage Multiplier
-技能效果增幅=Skill Effect Amp
+技能效果增幅=Skill Amp
 護盾倍率=Shield multiplier
 防禦力額外降低=Decrease DEF
 進階屬性加成=Effects Stats Bonus
@@ -953,65 +953,58 @@ r:"^當帶有『罪』的不同敵人同時被選為傷害目標時，傳導效�
 Mont - Montagne Kotone
 ----------
 r:"^每名同伴行動時，自身會獲得『冰晶』。每次集滿(\d+)顆『冰晶』後，可額外對當前目標造成1次追加效果。$"="<size\=30>Gain 1 [Ice Crystal] after an ally acts. When you have $1 [Ice Crystal], trigger a Follow Up to the current target.</size>"
-冰之綻放=Frost Lily
-凜冬撕裂=Winter Storm
-寒冰之刃=<size\=26>Durandal of Ice</size>
-忘我=Frozen in Time
-無境=State of Selflessness
+冰之綻放=Ice Bloom
+凜冬撕裂=Winter's Rend
+寒冰之刃=Frozen Blade
+忘我=Lose Oneself
+無境=Boundless
 
-r:"^冰之綻放 Lv.(\d+)$"="Frost Lily Lv.$1"
-r:"^冰之綻放 <color\=#0F69CB>Lv.(\d+)</color>$"="Frost Lily <color\=#0F69CB>Lv.$1</color>"
-r:"^對所有敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的冰凍屬性傷害，有<color\=#FFFC40>(\d+\.\d+%)</color>基礎機率使敵人陷入<link\="s|103"><u>凍結</u></link>狀態。\n<b><size\=28><color\=#850101>漫天飛雪孕育的花苞，所落之處綻放為璀璨冰花，對所有敵人造成冰凍傷害。</color></size></b>$"="Deal <color\=#FFFC40>$1</color> ATK Ice damage to all foes, with a <color\=#FFFC40>$2</color> base chance to inflict <link\="s|103"><u>Freeze</u></link>.\n<b><size\=28><color\=#850101>A flower bud spawned by the flying snow that blossoms into a sparkling ice flower, inflicting Frozen damage to all foes.</color></size></b>"
+r:"^對所有敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的冰凍屬性傷害，有<color\=#FFFC40>(\d+\.\d+%)</color>基礎機率使敵人陷入<link\="s|103"><u>凍結</u></link>狀態。\n<b><size\=28><color\=#850101>漫天飛雪孕育的花苞，所落之處綻放為璀璨冰花，對所有敵人造成冰凍傷害。</color></size></b>$"="Deal Ice damage to all foes equal to <color\=#FFFC40>$1</color> of ATK. <color\=#FFFC40>$2</color> base chance to inflict <link\="s|103"><u>Freeze</u></link>.\n<b><size\=28><color\=#850101>A flower bud spawned by the flying snow that blossoms into a sparkling ice flower, dealing Ice damage to all foes.</color></size></b>"
 
-r:"^凜冬撕裂 Lv.(\d+)$"="Winter Storm Lv.$1"
-r:"^凜冬撕裂 <color\=#0F69CB>Lv.(\d+)</color>$"="Winter Storm <color\=#0F69CB>Lv.$1</color>"
-r:"^對1名敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的冰凍屬性傷害，並獲得<link\="s\|119"><u>『冰晶』</u></link>4顆。\n<b><size\=28><color\=#850101>凜冬之中氤氳的寒氣逐漸成型，化作冰錐刺入目標的體內，以冰凍傷害重創目標。</color></size></b>$"="Deal <color\=#FFFC40>$1</color> ATK Ice damage to 1 foe, and gain 4 <link\="s|119"><u>[Ice Crystal]</u></link>.\n<b><size\=28><color\=#850101>Winter's cold air gradually molds itself into an ice cone and stabs into the target's body, inflicting severe damage with ice crystals.</color></size></b>"
+r:"^對1名敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的冰凍屬性傷害，並獲得<link\="s\|119"><u>『冰晶』</u></link>(\d+)顆。\n<b><size\=28><color\=#850101>凜冬之中氤氳的寒氣逐漸成型，化作冰錐刺入目標的體內，以冰凍傷害重創目標。</color></size></b>$"="Deal Ice damage to 1 foe equal to <color\=#FFFC40>$1</color> of ATK. Gain $2 <link\="s|119"><u>[Ice Crystal]</u></link> stacks.\n<b><size\=28><color\=#850101>Winter's cold air gradually molds itself into an ice cone and stabs into the target's body, dealing severe damage with ice crystals.</color></size></b>"
 
-r:"^寒冰之刃 Lv.(\d+)$"="Durandal of Ice Lv.$1"
-r:"^寒冰之刃 <color\=#0F69CB>Lv.(\d+)</color>$"="Durandal of Ice <color\=#0F69CB>Lv.$1</color>"
-r:"^對1名敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的冰凍屬性傷害，如果此時<link\="s\|119"><u>『冰晶』</u></link>數量為10或自身擁有『寒霜印記』則該技能獲得額外傷害提升。敵人生命值越低，則傷害提升越高，最多提升<color\=#FFFC40>(\d+\.\d+%)</color>。\n被動：『刀尖上的舞者』獲得額外傷害提升。敵人生命值越低，則傷害提升越高，最多提升<color\=#FFFC40>(\d+\.\d+%)</color>。\n<b><size\=28><color\=#850101>雪色壁障之中飛出的寒冰長槍，以迅疾之速刺向目標，並造成{{A}}式的冰凍傷害。</color></size></b>$"="Deal <color\=#FFFC40>$1</color> ATK Ice damage to 1 foe, increase damage if you have 10 <link\="s|119"><u>[Ice Crystal]</u></link>. The lower the foe's HP are, the higher the damage will be, up to a maximum of <color\=#FFFC40>$2</color>.\nPassive: [Blade Dancer] increase damage. The lower the foe's HP are, the higher the damage will be, up to a maximum of <color\=#FFFC40>$3</color>。\n<b><size\=28><color\=#850101>The long ice guns flying out of the snow -colored wall barrier to the target with fast SPD and cause destruction of freezing damage.</color></size></b>"
+r:"^對1名敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的冰凍屬性傷害，如果此時<link\="s\|119"><u>『冰晶』</u></link>數量為(\d+)或自身擁有『寒霜印記』則該技能獲得額外傷害提升。敵人生命值越低，則傷害提升越高，最多提升<color\=#FFFC40>(\d+\.\d+%)</color>。\n被動：『刀尖上的舞者』獲得額外傷害提升。敵人生命值越低，則傷害提升越高，最多提升<color\=#FFFC40>(\d+\.\d+%)</color>。\n<b><size\=28><color\=#850101>雪色壁障之中飛出的寒冰長槍，以迅疾之速刺向目標，並造成{{A}}式的冰凍傷害。</color></size></b>$"="Deal Ice damage to 1 foe equal to <color\=#FFFC40>$1</color> of ATK. When Kotone has $2 <link\="s|119"><u>[Ice Crystal]</u></link> stacks or [Frostbite Mark], increase damage based on foe's lost HP (up to <color\=#FFFC40>$3</color> DMG Bonus).\nPassive: Increase [Blade Dancer]'s damage based on foe's lost HP (up to <color\=#FFFC40>$4</color> DMG Bonus).\n<b><size\=28><color\=#850101>The long ice guns flying out of the snow-colored wall barrier to the target with fast speed and dealing Ice damage.</color></size></b>"
 
-r:"^『HIGHLIGHT』：對1名敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的冰凍屬性傷害。敵人的生命值越低，所受到的傷害越高，當敵人的生命值低於20%時，最高可獲得30%的傷害加成。\n『ONE MORE』：對1名敵人造成冰凍屬性傷害。\n近戰攻擊：使用近戰武器，對1名敵人造成物理屬性的少量傷害。\n槍械射擊：使用槍械射擊1名敵人，造成射擊屬性傷害，根據子彈數量可以射擊多次。$"="[HIGHLIGHT]: Deal <color\=#FFFC40>$1</color> ATK Ice damage to 1 foe. The lower the foe's HP are, the higher the damage will be, when they are at below 20% HP, gain 30% DMG Bonus. \n[ONE MORE]: Deal Ice damage to 1 foe. \nMelee Attack: Uses a melee weapon to deal light Phys damage to 1 foe. \nGun Attack: Deal Gun damage to 1 foe. Can fire until out of ammo."
+r:"^『HIGHLIGHT』：對1名敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的冰凍屬性傷害。敵人的生命值越低，所受到的傷害越高，當敵人的生命值低於(\d+%)時，最高可獲得(\d+%)的傷害加成。\n『ONE MORE』：對1名敵人造成冰凍屬性傷害。\n近戰攻擊：使用近戰武器，對1名敵人造成物理屬性的少量傷害。\n槍械射擊：使用槍械射擊1名敵人，造成射擊屬性傷害，根據子彈數量可以射擊多次。$"="[HIGHLIGHT]: Deal Ice damage to 1 foe equal to <color\=#FFFC40>$1</color> of ATK. Increase damage based on foe's lost HP. When their HP is below $2, gain $3 DMG Bonus.\n[ONE MORE]: Deal Ice damage to 1 foe. \nMelee Attack: Uses a melee weapon to deal light Phys damage to 1 foe. \nGun Attack: Deal Gun damage to 1 foe. Can fire until out of ammo."
 
-r:"^『刀尖上的舞者』發動時，有<color\=#FFFC40>(\d+\.\d+%)</color>基礎機率使敵人陷入<link\="s\|103"><u>凍結</u></link>狀態。$"="When using [Blade Dancer], there is a <color\=#FFFC40>$1</color> base chance to inflict <link\="s|103"><u>Freeze</u></link>."
-r:"^『刀尖上的舞者』發動時，有<color\=#0169ca>(\d+\.\d+%)</color>基礎機率使敵人陷入<link\="s\|103"><u>凍結</u></link>狀態。$"="When using [Blade Dancer], there is a <color\=#0169ca>$1</color> base chance to inflict <link\="s|103"><u>Freeze</u></link>."
+r:"^『刀尖上的舞者』發動時，有<color\=#FFFC40>(\d+\.\d+%)</color>基礎機率使敵人陷入<link\="s\|103"><u>凍結</u></link>狀態。$"="When activating [Dancer on Blade's Edge], <color\=#FFFC40>$1</color> base chance to inflict <link\="s|103"><u>Freeze</u></link>."
+r:"^『刀尖上的舞者』發動時，有<color\=#0169ca>(\d+\.\d+%)</color>基礎機率使敵人陷入<link\="s\|103"><u>凍結</u></link>狀態。$"="When activating [Dancer on Blade's Edge], <color\=#0169ca>$1</color> base chance to inflict <link\="s|103"><u>Freeze</u></link>."
 
-r:"^無境 Lv.(\d+)$"="<size\=28>State of Selflessness Lv.$1</size>"
 r:"^擊敗敵人時，獲得<link\="s\|119"><u>『冰晶』</u></link><color\=#FFFC40>(\d+)</color>顆。$"="When Kotone defeats a foe, gain <color\=#FFFC40>$1</color> <link\="s|119"><u>[Ice Crystal]</u></link> stacks."
 r:"^擊敗敵人時，獲得<link\="s\|119"><u>『冰晶』</u></link><color\=#0169ca>(\d+)</color>顆。$"="When Kotone defeats a foe, gain <color\=#0169ca>$1</color> <link\="s|119"><u>[Ice Crystal]</u></link> stacks."
 
-r:"^冰晶$"="Ice Crystal"
+冰晶=Ice Crystal
 r:"^<color\=#66ccff>『冰晶』</color>$"="<color\=#66ccff>[Ice Crystal]</color>"
-{{A}}特有的特殊戰鬥資源，『冰晶』達到一定數量後，自身回合結束時，觸發『刀尖上的舞者』。=When you have a certain amount of [Ice Crystal], use [Blade Dancer] at the end of your turn.
+{{A}}特有的特殊戰鬥資源，『冰晶』達到一定數量後，自身回合結束時，觸發『刀尖上的舞者』。={{A}}'s special combat resource, after reaching a set amount of [Ice Crystal], at the end of turn, activate [Blade Dancer].
 
-刀尖上的舞者=Blade Dancer
-r:"^<color\=#66ccff>『刀尖上的舞者』</color>$"="<color\=#66ccff>[Blade Dancer]</color>"
-r:"^{{A}}身上的『冰晶』達到了一定數量後，觸發一次冰凍屬性攻擊，這次攻擊視為追加效果。$"="When you have a certain amount of [Ice Crystal], do an Ice ATK once, this ATK is seen as a Follow Up."
-r:"^同伴行動時，自身獲得『冰晶』1顆，最多可獲得(\d+)顆『冰晶』。當『冰晶』數量為(\d+)時，自身使用技能後消耗(\d+)顆『冰晶』，對目標敵人造成1次(\d+%)攻擊力的冰凍屬性<link\="s\|100"><u>追加效果</u></link>，本次攻擊必定造成暴擊。使用『冰之綻放』、『凜冬撕裂』後觸發<link\="s\|100"><u>追加效果</u></link>時，自身額外獲得1層『寒霜印記』，『寒霜印記』可用來提升『寒冰之刃』造成的傷害。$"="Gain 1 [Ice Crystal] after an ally acts, up to $1. When you have $2 [Ice Crystal], spend $3 [Ice Crystal] after using a skill, dealing $4 ATK Ice damage as a <link\="s|100"><u>Follow Up</u></link>, this attack has Guaranteed Critical.\nWhen triggering <link\="s|100"><u>Follow Up</u></link> after using [Frost Lily], [Winter Storm], gain 1 [Parhelion] which can increase [Durandal of Ice] damage."
+刀尖上的舞者=<size\=21>Dancer on Blade's Edge</size>
+<color\=#66ccff>『刀尖上的舞者』</color>=<color\=#66ccff>[Dancer on Blade's Edge]</color>
+{{A}}身上的『冰晶』達到了一定數量後，觸發一次冰凍屬性攻擊，這次攻擊視為追加效果。=When {{A}} has a set amount of [Ice Crystal], activate an Ice attack once, this attack counts as a Follow Up.
+r:"^同伴行動時，自身獲得『冰晶』(\d+)顆，最多可獲得(\d+)顆『冰晶』。當『冰晶』數量為(\d+)時，自身使用技能後消耗(\d+)顆『冰晶』，對目標敵人造成1次(\d+%)攻擊力的冰凍屬性<link\="s\|100"><u>追加效果</u></link>，本次攻擊必定造成暴擊。使用『冰之綻放』、『凜冬撕裂』後觸發<link\="s\|100"><u>追加效果</u></link>時，自身額外獲得1層『寒霜印記』，『寒霜印記』可用來提升『寒冰之刃』造成的傷害。$"="When an ally acts, gain $1 [Ice Crystal] stacks. Stacks up to $2 times. When Kotone has $3 [Ice Crystal], spend $4 [Ice Crystal] stacks after using a skill to deal <link\="s|100"><u>Follow Up</u></link> Ice damage to the target equal to $5 of ATK, this attack has Guaranteed Critical.\After using [Ice Bloom] and [Winter's Rend] to activate <link\="s|100"><u>Follow Up</u></link>, grant Kotone 1 [Frostbite Mark] stack that can increase [Frozen Blade]'s DMG Dealt."
 <color\=#66ccff>『寒冰之刃』</color>=<color\=#66ccff>[Durandal of Ice]</color>
-{{A}}的主動技能，『冰晶』達到一定層數後，該技能會附帶目標已損生命值的額外加成。={{A}}'s active skill, after [Ice Crystal] reached a certain stack, this skill will increase damage based on the target's missing HP.
+{{A}}的主動技能，『冰晶』達到一定層數後，該技能會附帶目標已損生命值的額外加成。={{A}}'s active skill, after [Ice Crystal] reached a set stack, this skill will increase damage based on the target's lost HP.
 
-r:"^同伴行動時，自身獲得『冰晶』1顆，最多可獲得(\d+)顆『冰晶』。當『冰晶』數量為(\d+)時，自身使用技能後消耗(\d+)顆『冰晶』，對目標敵人造成1次(\d+%)攻擊力的冰凍屬性<link\="s\|100"><u>追加效果</u></link>，本次攻擊<link\="s\|220"><u>必定暴擊</u></link>。使用『冰之綻放』、『凜冬撕裂』後觸發<link\="s\|100"><u>追加效果</u></link>時，自身額外獲得1層『寒霜印記』，『寒霜印記』可用來提升『寒冰之刃』造成的傷害。$"="Gain 1 [Ice Crystal] after an ally acts, up to $1 [Ice Crystal]. When you have $2 [Ice Crystal], cosume $3 [Ice Crystal] after using a skill, dealing $4 ATK Ice damage as <link\="s|100"><u>Follow Up</u></link>, this attack has <link\="s|220"><u>Guaranteed Critical</u></link>. After using [Frost Lily] or [Winter Storm] to trigger <link\="s|100"><u>Follow Up</u></link>, additionally gain 1 [Parhelion], [Parhelion] can increase [Durandal of Ice] DMG Dealt."
+r:"^同伴行動時，自身獲得『冰晶』(\d+)顆，最多可獲得(\d+)顆『冰晶』。當『冰晶』數量為(\d+)時，自身使用技能後消耗(\d+)顆『冰晶』，對目標敵人造成1次(\d+%)攻擊力的冰凍屬性<link\="s\|100"><u>追加效果</u></link>，本次攻擊<link\="s\|220"><u>必定暴擊</u></link>。使用『冰之綻放』、『凜冬撕裂』後觸發<link\="s\|100"><u>追加效果</u></link>時，自身額外獲得1層『寒霜印記』，『寒霜印記』可用來提升『寒冰之刃』造成的傷害。$"="When an ally acts, gain $1 [Ice Crystal] stacks. Stacks up to $2 times. When Kotone has $3 [Ice Crystal], spend $4 [Ice Crystal] stacks after using a skill to deal <link\="s|100"><u>Follow Up</u></link> Ice damage to the target equal to $5 of ATK, this attack has <link\="s|220"><u>Guaranteed Critical</u></link>.\After using [Ice Bloom] and [Winter's Rend] to activate <link\="s|100"><u>Follow Up</u></link>, grant Kotone 1 [Frostbite Mark] stack that can increase [Frozen Blade]'s DMG Dealt."
 
 <color\=#66ccff>技能傷害</color>=<color\=#66ccff>Skill Damage</color>
 技能的傷害倍率。技能傷害提升效果為獨立加成。=Skill's damage multiplier, this is an independent bonus.
 
-行雲流水=Camel Spin
-r:"^回合結束時，獲得(\d+%)攻擊力的護盾，效果持續1回合。$"="At the end of your turn, gain $1 ATK Shield for 1 turn."
+行雲流水=Flow Like Water
+r:"^回合結束時，獲得(\d+%)攻擊力的護盾，效果持續(\d+)回合。$"="At the end of turn, gain a Shield equal to $1 of ATK for $2 turn."
 
-勾手一躍=Heart of Ice
+勾手一躍=Lutz Jump
 
-空中螺旋=Ice Princess
-r:"^<link\="s\|100"><u>追加效果</u></link>根據受攻擊目標已損失生命值增加<link\="s\|285"><u>技能傷害</u></link>，最高增加(\d+%)<link\="s\|285"><u>技能傷害</u></link>。$"="Increase <link\="s|100"><u>Follow Up</u></link> damage based on target's missing HP on the target, up to $1 <link\="s|285"><u>Skill Damage</u></link>."
-r:"^<link\="s\|100"><u>追加效果</u></link>根據受攻擊目標已損失生命值增加<link\="s\|285"><u>技能傷害</u></link>，最高增加(\d+%)的<link\="s\|285"><u>技能傷害</u></link>。$"="Increase <link\="s|100"><u>Follow Up</u></link> damage based on target's missing HP on the target, up to $1 <link\="s|285"><u>Skill Damage</u></link>."
+空中螺旋=Flying Spin
+r:"^<link\="s\|100"><u>追加效果</u></link>根據受攻擊目標已損失生命值增加<link\="s\|285"><u>技能傷害</u></link>，最高增加(\d+%)的<link\="s\|285"><u>技能傷害</u></link>。$"="Increase <link\="s|100"><u>Follow Up</u></link> <link\="s|285"><u>Skill Damage</u></link> based on target's lost HP (up to $1 <link\="s|285"><u>Skill Damage</u></link>)."
+r:"^<link\="s\|100"><u>追加效果</u></link>根據受攻擊目標已損失生命值增加<link\="s\|285"><u>技能傷害</u></link>，最高增加(\d+%)\<link\="s\|285"><u>技能傷害</u></link>。$"="Increase <link\="s|100"><u>Follow Up</u></link> <link\="s|285"><u>Skill Damage</u></link> based on target's lost HP (up to $1 <link\="s|285"><u>Skill Damage</u></link>)."
 
-熱烈舞動=Axel Jump
+熱烈舞動=Passionate Dance
 
-花樣接續步=Resilience
-r:"^HIGHLIGHT效果提升：HIGHLIGHT技能的傷害提升效果最高提升至(\d+%)。$"="HIGHLIGHT Enhanced: Increase the DMG Bonus cap on your HIGHLIGHT to $1."
+花樣接續步=Step Sequence
+r:"^HIGHLIGHT效果提升：HIGHLIGHT技能的傷害提升效果最高提升至(\d+%)。$"="HIGHLIGHT Enhanced: Increase HIGHLIGHT's DMG Bonus cap to $1."
 
-時空定格=Opening Ceremony
-r:"^戰鬥開始時，獲得『冰晶』(\d+)顆，『冰晶』最大數量提升至(\d+)。$"="At the start of battle, gain $1 [Ice Crystal]. Increase the maximum number of [Ice Crystal] to $2."
+時空定格=Time Freeze
+r:"^戰鬥開始時，獲得『冰晶』(\d+)顆，『冰晶』最大數量提升至(\d+)。$"="At the start of battle, gain $1 [Ice Crystal] stacks. Increase the maximum number of [Ice Crystal] to $2."
 
 ----------
 Fleuret - Seiji Shiratori
@@ -1291,53 +1284,53 @@ r:"^使自身與處於<link\="s\|121"><u>『誓約』</u></link>的同伴，獲�
 Moko - Tomoko Noge
 ----------
 r:"^戰鬥開始時獲得(\d+)個『青葉』，每(\d+)回合獲得(\d+)個『青葉』，上限(\d+)層。『青葉』用於釋放技能。$"="<size\=27>At the start of battle, gain $1 [Greenleaf]. Gain $3 [Greenleaf] every $2 turns, up to $4 stacks. [Greenleaf] is used for skills.</size>"
-念之旋律=<size\=27>Psyche Melody</size>
-葉笛讚歌=<size\=23>Cheering You On</size>
+念之旋律=Psyche Melody
+葉笛讚歌=<size\=21>Leaf Flute's Hymn</size>
 晚安曲=<size\=27>Spirit's Lullaby</size>
-幻想=Esprit de Corps
-追尋=Insult to Injury
+幻想=Fantasy
+追尋=Pursuit
 
-r:"^對所有敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的念動屬性傷害，並獲得(\d+)個<link\="s\|131"><u>『青葉』</u></link>。\n<b><size\=28><color\=#850101>旋律的音符在戰場上迴響，織成一道華麗的光幕，對敵人造成念動傷害。</color></size></b>$"="Deal <color\=#FFFC40>$1</color> ATK Psy damage to all foes, and gain $2 stacks of <link\="s|131"><u>[Greenleaf]</u></link>.\n<b><size\=28><color\=#850101>Melodic notes echo across the battlefield, weaving a magnificent curtain of light and inflicting psychic damage on foes.</color></size></b>"
+r:"^對所有敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的念動屬性傷害，並獲得(\d+)個<link\="s\|131"><u>『青葉』</u></link>。\n<b><size\=28><color\=#850101>旋律的音符在戰場上迴響，織成一道華麗的光幕，對敵人造成念動傷害。</color></size></b>$"="Deal Psy damage to all foes equal to <color\=#FFFC40>$1</color> of ATK, then gain $2 stacks of <link\="s|131"><u>[Greenleaf]</u></link>.\n<b><size\=28><color\=#850101>Melodic notes echo across the battlefield, weaving a magnificent curtain of light and dealing Psy damage to foes.</color></size></b>"
 
-r:"^葉笛讚歌 Lv.(\d+)$"="Cheering You On Lv.$1"
-r:"^葉笛讚歌 <color\=#0F69CB>Lv.(\d+)</color>$"="Cheering You On <color\=#0F69CB>Lv.$1</color>"
-r:"^<nobr>使1名同伴獲得『葉鳴小調』：使其攻擊力提升(\d+%)，並且額外提升相當於{{A}}攻擊力(\d+%)的攻擊力\（上限為<color\=#FFFC40>(\d+)</color>點攻擊力\），同時使其效果命中提升(\d+%)，持續(\d+)回合。該技能消耗(\d+)個<link\="s\|131"><u>『青葉』</u></link>。\n<b><size\=28><color\=#850101>詩和樂的協鳴穿過山谷與原野，為英勇的同伴帶去了吟遊者的祝福。</color></size></b>$"="<nobr>Give 1 ally [Cheer Song]: Increase their ATK by $1, additionally increase their ATK based on $2 own ATK (Up to <color\=#FFFC40>$3</color> ATK) and increase their Ailment ACC by $4 for $5 turns. Spend $6 <link\="s|131"><u>[Greenleaf]</u></link>.\n<b><size\=28><color\=#850101>The chorus of poetry and music passes through the valleys and fields, bringing the bard's blessing to his valiant companion.</color></size></b>"
+r:"^葉笛讚歌 Lv.(\d+)$"="Leaf Flute's Hymn Lv.$1"
+r:"^葉笛讚歌 <color\=#0F69CB>Lv.(\d+)</color>$"="Leaf Flute's Hymn <color\=#0F69CB>Lv.$1</color>"
+r:"^<nobr>使1名同伴獲得『葉鳴小調』：使其攻擊力提升(\d+%)，並且額外提升相當於{{A}}攻擊力(\d+%)的攻擊力\（上限為<color\=#FFFC40>(\d+)</color>點攻擊力\），同時使其效果命中提升(\d+%)，持續(\d+)回合。該技能消耗(\d+)個<link\="s\|131"><u>『青葉』</u></link>。\n<b><size\=28><color\=#850101>詩和樂的協鳴穿過山谷與原野，為英勇的同伴帶去了吟遊者的祝福。</color></size></b>$"="<nobr>Grant 1 ally [Leaf's Minor]: Increase ATK by $1, additionally increase ATK based on $2 of Tomoko's ATK (up to <color\=#FFFC40>$3</color> ATK) and increase their Ailment ACC by $4. Lasts for $5 turns. Spend $6 <link\="s|131"><u>[Green Leaf]</u></link>.\n<b><size\=28><color\=#850101>The chorus of poetry and music passes through the valleys and fields, bringing the bard's blessing to his valiant companion.</color></size></b>"
 
 r:"^晚安曲 Lv.(\d+)$"="Spirit's Lullaby Lv.$1"
 r:"^晚安曲 <color\=#0F69CB>Lv.(\d+)</color>$"="Spirit's Lullaby <color\=#0F69CB>Lv.$1</color>"
-r:"^<nobr>有<color\=#FFFC40>(\d+\.\d+%)</color>基礎機率使1名敵人陷入<link\="s\|109"><u>睡眠</u></link>狀態，效果持續(\d+)回合。若命中，則使敵人受到的下1次傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>。若未命中，則提升<color\=#FFFC40>(\d+\.\d+%)</color>。該技能消耗(\d+)個<link\="s\|131"><u>『青葉』</u></link>。\n<b><size\=28><color\=#850101>吟唱的歌聲如同一縷微風，輕柔地穿過敵人的耳畔，化作了安詳的睡夢。</color></size></b>$"="<nobr>There is a <color\=#FFFC40>$1</color> base chance to inflict 1 foe with <link\="s|109"><u>Sleep</u></link> for $2 turn. If inflicted, increase their next hit of DMG Taken by <color\=#FFFC40>$3</color>. If not inflicted, increase their next hit of DMG Taken by <color\=#FFFC40>$4</color>. Spend $5 <link\="s|131"><u>[Greenleaf]</u></link>.\n<b><size\=28><color\=#850101>The chanting of the song is like a breeze that gently passes through the foe's ears and turns them into a peaceful sleep.</color></size></b>"
+r:"^<nobr>有<color\=#FFFC40>(\d+\.\d+%)</color>基礎機率使1名敵人陷入<link\="s\|109"><u>睡眠</u></link>狀態，效果持續(\d+)回合。若命中，則使敵人受到的下1次傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>。若未命中，則提升<color\=#FFFC40>(\d+\.\d+%)</color>。該技能消耗(\d+)個<link\="s\|131"><u>『青葉』</u></link>。\n<b><size\=28><color\=#850101>吟唱的歌聲如同一縷微風，輕柔地穿過敵人的耳畔，化作了安詳的睡夢。</color></size></b>$"="<nobr><color\=#FFFC40>$1</color> base chance to inflict <link\="s|109"><u>Sleep</u></link> on 1 foe for $2 turn. On sucess, increase their DMG Taken for the next attack by <color\=#FFFC40>$4</color>. On failure, increase their DMG Taken by <color\=#FFFC40>$5</color>. Spend $6 <link\="s|131"><u>[Greenleaf]</u></link>.\n<b><size\=28><color\=#850101>The chanting of the song is like a breeze that gently passes through the foe's ears and turns them into a peaceful sleep.</color></size></b>"
 
-r:"^『HIGHLIGHT』：使1名敵人有(\d+%)的基礎機率陷入<link\="s\|109"><u>睡眠</u></link>狀態，效果持續(\d+)回合，並使其下(\d+)次受到的傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>,效果持續(\d+)回合。\n『ONE MORE』：對1名敵人造成念動屬性傷害。\n近戰攻擊：使用近戰武器，對1名敵人造成物理屬性的少量傷害。\n槍械射擊：使用槍械射擊1名敵人，造成射擊屬性傷害，根據子彈數量可以射擊多次。$"="[HIGHLIGHT]: There is a $1 base chance to inflict 1 foe with <link\="s|109"><u>Sleep</u></link> for $2 turn, and increase their next hit of DMG Taken by <color\=#FFFC40>$4</color> for $5 turn.\n[ONE MORE]: Deal Psy damage to 1 foe. \nMelee Attack: Uses a melee weapon to deal light Phys damage to 1 foe. \nGun Attack: Deal Gun damage to 1 foe. Can fire until out of ammo."
+r:"^『HIGHLIGHT』：使1名敵人有(\d+%)的基礎機率陷入<link\="s\|109"><u>睡眠</u></link>狀態，效果持續(\d+)回合，並使其下(\d+)次受到的傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>,效果持續(\d+)回合。\n『ONE MORE』：對1名敵人造成念動屬性傷害。\n近戰攻擊：使用近戰武器，對1名敵人造成物理屬性的少量傷害。\n槍械射擊：使用槍械射擊1名敵人，造成射擊屬性傷害，根據子彈數量可以射擊多次。$"="[HIGHLIGHT]: $1 base chance to inflict <link\="s|109"><u>Sleep</u></link> on 1 foe for $2 turn. Increase their DMG Taken from the next attack by <color\=#FFFC40>$4</color> for $5 turn.\n[ONE MORE]: Deal Psy damage to 1 foe. \nMelee Attack: Uses a melee weapon to deal light Phys damage to 1 foe. \nGun Attack: Deal Gun damage to 1 foe. Can fire until out of ammo."
 
-r:"^以同伴為目標釋放技能時，使其造成的傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>，效果持續(\d+)回合。$"="When using skills on allies, increase their DMG Dealt by <color\=#FFFC40>$1</color> for $2 turns."
-r:"^以同伴為目標釋放技能時，使其造成的傷害提升<color\=#0169ca>(\d+\.\d+%)</color>，效果持續(\d+)回合。$"="When using skills on allies, increase their DMG Dealt by <color\=#0169ca>$1</color> for $2 turns."
+r:"^以同伴為目標釋放技能時，使其造成的傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>，效果持續(\d+)回合。$"="When using a skill on an ally, increase their DMG Dealt <color\=#FFFC40>$1</color> for $2 turns."
+r:"^以同伴為目標釋放技能時，使其造成的傷害提升<color\=#0169ca>(\d+\.\d+%)</color>，效果持續(\d+)回合。$"="When using a skill on an ally, increase their DMG Dealt <color\=#0169ca>$1</color> for $2 turns."
 
-r:"^使所有同伴對處於<link\="s\|106"><u>精神異常</u></link>的敵人造成的傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>。$"="Increase all allies' DMG Dealt to foes inflicted with <link\="s|106"><u>Mental Ailment</u></link> by <color\=#FFFC40>$1</color>."
-r:"^使所有同伴對處於<link\="s\|106"><u>精神異常</u></link>的敵人造成的傷害提升<color\=#0169ca>(\d+\.\d+%)</color>。$"="Increase all allies' DMG Dealt to foes inflicted with <link\="s|106"><u>Mental Ailment</u></link> by <color\=#0169ca>$1</color>."
+r:"^使所有同伴對處於<link\="s\|106"><u>精神異常</u></link>的敵人造成的傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>。$"="Increase all allies' DMG Dealt to foes with <link\="s|106"><u>Mental Ailment</u></link> by <color\=#FFFC40>$1</color>."
+r:"^使所有同伴對處於<link\="s\|106"><u>精神異常</u></link>的敵人造成的傷害提升<color\=#0169ca>(\d+\.\d+%)</color>。$"="Increase all allies' DMG Dealt to foes with <link\="s|106"><u>Mental Ailment</u></link> by <color\=#0169ca>$1</color>."
 
 <color\=#66ccff>『青葉』</color>=<color\=#66ccff>[Greenleaf]</color>
 青葉=Greenleaf
-{{A}}的特殊資源，用於釋放技能。=Special resource needed \nfor using skills.
-葉鳴小調=Cheer Song
+{{A}}的特殊資源，用於釋放技能。={{A}}'s special resource needed to use skills.
+葉鳴小調=Leaf's Minor
 
-密林的饋贈=Self-Renewal
-r:"^戰鬥開始時，{{A}}獲得(\d+)個<link\="s\|131"><u>『青葉』</u></link>。每(\d+)個回合，{{A}}回復(\d+)個<link\="s\|131"><u>『青葉』</u></link>。<link\="s\|131"><u>『青葉』</u></link>上限(\d+)層。$"="At the start of battle, gain $1 stacks of <link\="s|131"><u>[Greenleaf]</u></link>. Gain $3 stacks of <link\="s|131"><u>[Greenleaf]</u></link> every $2 turns, up to $4 stacks."
+密林的饋贈=Gift of the Forest
+r:"^戰鬥開始時，{{A}}獲得(\d+)個<link\="s\|131"><u>『青葉』</u></link>。每(\d+)個回合，{{A}}回復(\d+)個<link\="s\|131"><u>『青葉』</u></link>。<link\="s\|131"><u>『青葉』</u></link>上限(\d+)層。$"="At the start of battle, {{A}} gains $1 <link\="s|131"><u>[Greenleaf]</u></link> stacks. Every $2 turns, {{A}} restores $3 <link\="s|131"><u>[Greenleaf]</u></link>. Stacks up to $4 times."
 
-草色呼吸=Good Save
-r:"^消耗<link\="s\|131"><u>『青葉』</u></link>時，使當前生命值百分比最低的同伴恢復(\d+%)攻擊力的生命值。$"="When spending <link\="s|131"><u>[Greenleaf]</u></link>, restore $1 ATK as HP to the lowest current HP% ally."
+草色呼吸=Breath of Grass
+r:"^消耗<link\="s\|131"><u>『青葉』</u></link>時，使當前生命值百分比最低的同伴恢復(\d+%)攻擊力的生命值。$"="When spending <link\="s|131"><u>[Greenleaf]</u></link>, restore HP to the ally with the lowest HP% by $1 of ATK."
 
-樹影獸嗥=Give It Your All
+樹影獸嗥=Lively Forest
 
-生生不息=Shift Change
-r:"^初始特性的<link\="s\|131"><u>『青葉』</u></link>回復效果改為每回合回復(\d+)個。$"="You now restore $1 <link\="s|131"><u>[Greenleaf]</u></link> per turn."
+生生不息=Cycle of Life
+r:"^初始特性的<link\="s\|131"><u>『青葉』</u></link>回復效果改為每回合回復(\d+)個。$"="Tomoko now restores $1 <link\="s|131"><u>[Greenleaf]</u></link> per turn."
 
-山野合奏=Daily Challenge
+山野合奏=Wild Ensemble
 
-吟誦安眠之謠=Lingering Lullaby
-r:"^HIGHLIGHT效果提升：使目標敵人受到的下1次傷害額外提升(\d+%)。$"="HIGHLIGHT Enhanced: Additionally increase their next hit of DMG Taken by $1."
+吟誦安眠之謠=Ballad of Slumber
+r:"^HIGHLIGHT效果提升：使目標敵人受到的下1次傷害額外提升(\d+%)。$"="HIGHLIGHT Enhanced: Additionally increase their DMG Taken from the next attack by $1."
 
-夢境陷阱=Celebratory Tone
-r:"^持有『葉鳴小調』的同伴，造成的傷害提升(\d+%)，效果命中提升(\d+%)。$"="Allies with [Cheer Song] increase their DMG Dealt by $1 and Ailment ACC by $2."
+夢境陷阱=Dream Trap
+r:"^持有『葉鳴小調』的同伴，造成的傷害提升(\d+%)，效果命中提升(\d+%)。$"="Allies with [Leaf's Minor] increase DMG Dealt by $1 and Ailment ACC by $2."
 
 ----------
 Leon - Leo Kamiyama
@@ -1906,6 +1899,8 @@ r:"^進入戰鬥時，為所有同伴添加<link\="s\|201"><u>『正直聖印』
 靈魂禱告=<size\=19>Prayer of Spirituality</size>
 犧牲=Sacrifice
 謙恭=Humility
+澄心=Serenity
+共誓=Shared Vow
 
 r:"^憐憫祝福 Lv.(\d+)$"="<size\=23>Blessing of Compassion Lv.$1</size>"
 r:"^憐憫祝福 <color\=#0F69CB>Lv.(\d+)</color>$"="<size\=23>Blessing of Compassion <color\=#0F69CB>Lv.$1</color></size>"
@@ -1921,11 +1916,9 @@ r:"^立即為所有同伴添加1層可抵禦(\d+%)防禦力\+(\d+)/(\d+)/(\d+)�
 
 r:"^『HIGHLIGHT』：立即為所有同伴添加1層可抵禦<color\=#FFFC40>(\d+\.\d+%)</color>防禦力\+<color\=#FFFC40>(\d+)</color>傷害的<link\="s\|203"><u>『聖潔庇佑』</u></link>，同時使所有同伴受到傷害降低<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『ONE MORE』：對1名敵人造成冰凍屬性傷害。\n近戰攻擊：使用近戰武器，對1名敵人造成物理屬性的少量傷害。\n槍械射擊：使用槍械射擊1名敵人，造成射擊屬性傷害，根據子彈數量可以射擊多次。$"="[HIGHLIGHT]: Immediately give all allies 1 stack of <color\=#FFFC40>$1</color> DEF + <color\=#FFFC40>$2</color> Shield as <link\="s|203"><u>[Holy Protection]</u></link>, decrease all allies' DMG Taken by <color\=#FFFC40>$3</color> for $4 turns. \n[ONE MORE]: Deal Ice damage to 1 foe. \nMelee Attack: Uses a melee weapon to deal light Phys damage to 1 foe. \nGun Attack: Deal Gun damage to 1 foe. Can fire until out of ammo."
 
-r:"^犧牲 Lv.(\d+)$"="Sacrifice Lv.$1"
 r:"^處於{{A}}護盾保護下的同伴獲得<color\=#FFFC40>(\d+\.\d+%)</color>的防禦力提升及<color\=#FFFC40>(\d+\.\d+%)</color>的效果抵抗提升。$"="When allies have a Shield granted by {{A}}, increase DEF by <color\=#FFFC40>$1</color> and Ailment RES by <color\=#FFFC40>$2</color>."
 r:"^處於{{A}}護盾保護下的同伴獲得<color\=#0169ca>(\d+\.\d+%)</color>的防禦力提升及<color\=#0169ca>(\d+\.\d+%)</color>的效果抵抗提升。$"="When allies have a Shield granted by {{A}}, increase DEF by <color\=#0169ca>$1</color> and Ailment RES by <color\=#0169ca>$2</color>."
 
-r:"^謙恭 Lv.(\d+)$"="Humility Lv.$1"
 r:"^{{A}}在場時，任意同伴每次成功抵抗詛咒/元素異常/精神異常狀態時，分別獲得1/2/3層增益。每層使同伴傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合，最多可疊加(\d+)層。達到(\d+)層時，額外提升<color\=#FFFC40>(\d+\.\d+%)</color>的暴擊效果，持續(\d+)回合。$"="When {{A}} is present, when any ally resisted a Curse/Elemental Ailment/Mental Ailment, grant 1/2/3 buff stacks respectively. For each buff stack, increase that ally's DMG Dealt by <color\=#FFFC40>$1</color> for $2 turns. Stacks up to $3 times. At $4 buff stacks, additionally increase Crit DMG by <color\=#FFFC40>$5</color> for $6 turns."
 r:"^{{A}}在場時，任意同伴每次成功抵抗詛咒/元素異常/精神異常狀態時，分別獲得1/2/3層增益。每層使同伴傷害提升<color\=#0169ca>(\d+\.\d+%)</color>，持續(\d+)回合，最多可疊加(\d+)層。達到(\d+)層時，額外提升<color\=#0169ca>(\d+\.\d+%)</color>的暴擊效果，持續(\d+)回合。$"="When {{A}} is present, when any ally resisted a Curse/Elemental Ailment/Mental Ailment, grant 1/2/3 buff stacks respectively. For each buff stack, increase that ally's DMG Dealt by <color\=#0169ca>1</color> for $2 turns. Stacks up to $3 times. At $4 buff stacks, additionally increase Crit DMG by <color\=#0169ca>$5</color> for $6 turns."
 
@@ -3866,7 +3859,7 @@ r:"^對1名敵人造成1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的祝福
 
 r:"^二元合一的面具 Lv.(\d+)$"="<size\=26>Two Masks as One Lv.$1</size>"
 r:"^二元合一的面具 <color\=#0F69CB>Lv.(\d+)</color>$"="<size\=26>Two Masks as One <color\=#0F69CB>Lv.$1</color></size>"
-r:"^使用條件：自身擁有任意兩種『<link\="s\|273"><u>相貌</u></link>』\n對1名敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的萬能屬性傷害\（每有(\d+)點<link\="s\|271"><u>面具強度</u></link>會觸發(\d+%)強度的上述效果\）。\n消耗所有『<link\="s\|273"><u>相貌</u></link>』，根據消耗的『<link\="s\|273"><u>相貌</u></link>』產生對應的效果。\n『稚氣』\+『教誨』：為所有同伴恢復相當於{{A}}&{{B}}攻擊力<color\=#FFFC40>(\d+\.\d+%)</color>\+<color\=#FFFC40>(\d+)</color>的生命值。自身每有(\d+)點<link\="s\|271"><u>面具強度</u></link>，使所有同伴傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『稚氣』\+『無序』：使除自身以外所有同伴獲得<color\=#FFFC40>(\d+\.\d+%)</color>的『<link\="s\|272"><u>技能效果增幅</u></link>』；自身每有(\d+)點<link\="s\|271"><u>面具強度</u></link>，使所有同伴暴擊效果提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『<link\="s\|272"><u>技能效果增幅</u></link>』：使{{C}}技能/戰鬥技巧中技能升級項的技能強度提升，該效果與其他加成效果獨立計算。\n『稚氣』\+『因果』：使本次技能的萬能傷害變為群體傷害。\n『教誨』\+『無序』：為所有同伴添加相當於{{A}}&{{B}}攻擊力<color\=#FFFC40>(\d+\.\d+%)</color>\+<color\=#FFFC40>(\d+)</color>的護盾，並獲得1層倒地值。自身每有(\d+)點<link\="s\|271"><u>面具強度</u></link>，使所有同伴防禦力提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『教誨』\+『因果』：有(\d+%)的基礎機率使目標獲得觸電、風襲以及(\d+)層詛咒，自身獲得(\d+)層祝福，持續(\d+)回合。使所有敵人防禦力降低<color\=#FFFC40>(\d+\.\d+%)</color>\+自身每有(\d+)點<link\="s\|271"><u>面具強度</u></link>額外降低<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『無序』\+『因果』：使本次技能額外造成1次萬能傷害，並使自身獲得『叛逆者的監視』，持續(\d+)回合。\n『叛逆者的監視』：釋放技能時，臨時獲得除自身外攻擊力最高的支配/反抗同伴<color\=#FFFC40>(\d+\.\d+%)</color>全部<link\="s\|274"><u>進階屬性</u></link>加成。\n<b><size\=28><color\=#850101>命運輪盤緩慢旋轉，力量的兩面交融為一，每一次審判既是塑造，也是終結，將敵人拽進無法擺脫的深淵。</color></size></b>$"="Usable when any 2 types of [<link\="s|273"><u>Facade</u></link>] have been gained.\nDeal Almighty damage to 1 foe equal to <color\=#FFFC40>$1</color> of ATK (increase this effect by $3 for every $2 point of <link\="s|271"><u>Desire Level</u></link>). Also, spend all [<link\="s|273"><u>Facades</u></link>] to activate the following effects based on their combination.\n[Facade of Mischief & Innocence] + [Facade of Service & Admonition]: Restore party's HP equal to <color\=#FFFC40>$4</color> of ATK + <color\=#FFFC40>$5</color>. Also, increase party's DMG Dealt by <color\=#FFFC40>$7</color> X <link\="s|271"><u>Desire Level</u></link> points / $6 for $8 turns.\n[Facade of Mischief & Innocence] + [Facade of Absurdity & Nonsense]: Grant other allies <color\=#FFFC40>$9</color> of [<link\="s|272"><u>Skill Effect Amp</u></link>] for $12 turns. Also, increase other allies' Crit DMG by <color\=#FFFC40>$11</color> X <link\="s|271"><u>Desire Level</u></link> points / $10. \nSkill Effect Amp: Increase the values of {{C}} skills and Thief Tactics that are increased when leveled up. This effect is calculated separately from other effects.\n[Facade of Mischief & Innocence] + [Facade of Luck & Loss]: Change this skill's target to all foes.\n[Facade of Service & Admonition] + [Facade of Absurdity & Nonsense]: Grant all allies a Shield equal to <color\=#FFFC40>$13</color> of Justine & Caroline's ATK + <color\=#FFFC40>$14</color> and 1 Down Point for $17 turns. Also, increase party's DEF by <color\=#FFFC40>$16</color> X <link\="s|271"><u>Desire Level</u></link> points / $15.\n[Facade of Service & Admonition] + [Facade of Luck & Loss]: $18 base chance to inflict Shock, Windswept and $19 Curse stacks on the main target, and gain $20 Blessing stacks. These effects last for $21 turns. Also, decrease all foes' DEF by <color\=#FFFC40>$22</color> + <color\=#FFFC40>$24</color> X Desire Level points / $23 for $25 turns.\n[Facade of Absurdity & Nonsense] + [Facade of Luck & Loss]: This skill deals 1 more hit of Almighty damage. Also, gain [Rebel Surveillance] for $26 turns.\n[Rebel Surveillance]: When using skills, temporarily gain <color\=#FFFC40>$27</color> of <link\="s|274"><u>Effects Stats</u></link> from the Assassin/Sweeper ally with the highest ATK (excluding Justine & Caroline).\n<b><size\=28><color\=#850101>With the power of the Velvet Room's attendants, harness a variety of Facades to grant various effects.</color></size></b>"
+r:"^使用條件：自身擁有任意兩種『<link\="s\|273"><u>相貌</u></link>』\n對1名敵人造成<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的萬能屬性傷害\（每有(\d+)點<link\="s\|271"><u>面具強度</u></link>會觸發(\d+%)強度的上述效果\）。\n消耗所有『<link\="s\|273"><u>相貌</u></link>』，根據消耗的『<link\="s\|273"><u>相貌</u></link>』產生對應的效果。\n『稚氣』\+『教誨』：為所有同伴恢復相當於{{A}}&{{B}}攻擊力<color\=#FFFC40>(\d+\.\d+%)</color>\+<color\=#FFFC40>(\d+)</color>的生命值。自身每有(\d+)點<link\="s\|271"><u>面具強度</u></link>，使所有同伴傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『稚氣』\+『無序』：使除自身以外所有同伴獲得<color\=#FFFC40>(\d+\.\d+%)</color>的『<link\="s\|272"><u>技能效果增幅</u></link>』；自身每有(\d+)點<link\="s\|271"><u>面具強度</u></link>，使所有同伴暴擊效果提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『<link\="s\|272"><u>技能效果增幅</u></link>』：使{{C}}技能/戰鬥技巧中技能升級項的技能強度提升，該效果與其他加成效果獨立計算。\n『稚氣』\+『因果』：使本次技能的萬能傷害變為群體傷害。\n『教誨』\+『無序』：為所有同伴添加相當於{{A}}&{{B}}攻擊力<color\=#FFFC40>(\d+\.\d+%)</color>\+<color\=#FFFC40>(\d+)</color>的護盾，並獲得1層倒地值。自身每有(\d+)點<link\="s\|271"><u>面具強度</u></link>，使所有同伴防禦力提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『教誨』\+『因果』：有(\d+%)的基礎機率使目標獲得觸電、風襲以及(\d+)層詛咒，自身獲得(\d+)層祝福，持續(\d+)回合。使所有敵人防禦力降低<color\=#FFFC40>(\d+\.\d+%)</color>\+自身每有(\d+)點<link\="s\|271"><u>面具強度</u></link>額外降低<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『無序』\+『因果』：使本次技能額外造成1次萬能傷害，並使自身獲得『叛逆者的監視』，持續(\d+)回合。\n『叛逆者的監視』：釋放技能時，臨時獲得除自身外攻擊力最高的支配/反抗同伴<color\=#FFFC40>(\d+\.\d+%)</color>全部<link\="s\|274"><u>進階屬性</u></link>加成。\n<b><size\=28><color\=#850101>命運輪盤緩慢旋轉，力量的兩面交融為一，每一次審判既是塑造，也是終結，將敵人拽進無法擺脫的深淵。</color></size></b>$"="Usable when any 2 types of [<link\="s|273"><u>Facade</u></link>] have been gained.\nDeal Almighty damage to 1 foe equal to <color\=#FFFC40>$1</color> of ATK (increase this effect by $3 for every $2 point of <link\="s|271"><u>Desire Level</u></link>). Also, spend all [<link\="s|273"><u>Facades</u></link>] to activate the following effects based on their combination.\n[Facade of Mischief & Innocence] + [Facade of Service & Admonition]: Restore party's HP equal to <color\=#FFFC40>$4</color> of ATK + <color\=#FFFC40>$5</color>. Also, increase party's DMG Dealt by <color\=#FFFC40>$7</color> X <link\="s|271"><u>Desire Level</u></link> points / $6 for $8 turns.\n[Facade of Mischief & Innocence] + [Facade of Absurdity & Nonsense]: Grant other allies <color\=#FFFC40>$9</color> of [<link\="s|272"><u>Skill Amp</u></link>] for $12 turns. Also, increase other allies' Crit DMG by <color\=#FFFC40>$11</color> X <link\="s|271"><u>Desire Level</u></link> points / $10. \nSkill Amp: Increase the values of {{C}} skills and Thief Tactics that are increased when leveled up. This effect is calculated separately from other effects.\n[Facade of Mischief & Innocence] + [Facade of Luck & Loss]: Change this skill's target to all foes.\n[Facade of Service & Admonition] + [Facade of Absurdity & Nonsense]: Grant all allies a Shield equal to <color\=#FFFC40>$13</color> of Justine & Caroline's ATK + <color\=#FFFC40>$14</color> and 1 Down Point for $17 turns. Also, increase party's DEF by <color\=#FFFC40>$16</color> X <link\="s|271"><u>Desire Level</u></link> points / $15.\n[Facade of Service & Admonition] + [Facade of Luck & Loss]: $18 base chance to inflict Shock, Windswept and $19 Curse stacks on the main target, and gain $20 Blessing stacks. These effects last for $21 turns. Also, decrease all foes' DEF by <color\=#FFFC40>$22</color> + <color\=#FFFC40>$24</color> X Desire Level points / $23 for $25 turns.\n[Facade of Absurdity & Nonsense] + [Facade of Luck & Loss]: This skill deals 1 more hit of Almighty damage. Also, gain [Rebel Surveillance] for $26 turns.\n[Rebel Surveillance]: When using skills, temporarily gain <color\=#FFFC40>$27</color> of <link\="s|274"><u>Effects Stats</u></link> from the Assassin/Sweeper ally with the highest ATK (excluding Justine & Caroline).\n<b><size\=28><color\=#850101>With the power of the Velvet Room's attendants, harness a variety of Facades to grant various effects.</color></size></b>"
 
 r:"^『HIGHLIGHT』：{{A}}&{{B}}釋放HIGHLIGHT時，可以從攜帶的2組{{C}}中選擇一個對應的HIGHLIGHT發動。（HIGHLIGHT冷卻時間獨立計算）\n『頑皮與天真的面具』：使所有同伴攻擊力提升<color\=#FFFC40>(\d+\.\d+%)</color>、傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『奉獻與警示的面具』：為所有同伴恢復相當於{{A}}&{{B}}攻擊力<color\=#FFFC40>(\d+\.\d+%)</color>\+<color\=#FFFC40>(\d+)</color>的生命值，並且使友方全體同伴最大生命值提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『荒謬與悖理的面具』：對1名敵人造成1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的念動屬性傷害和1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的核熱屬性傷害，使自身和攻擊力最高的同伴（優先選擇支配/反抗同伴）的攻擊力提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『福果與禍因的面具』：對所有敵人造成1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的祝福屬性傷害和1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的詛咒屬性傷害，自身攻擊力提升<color\=#FFFC40>(\d+\.\d+%)</color>、暴擊效果提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『ONE MORE』：對1名敵人造成萬能屬性傷害。\n近戰攻擊：使用近戰武器，對1名敵人造成物理屬性的少量傷害。\n槍械攻擊：使用槍械射擊1名敵人，每次向1名敵人射擊1發，造成射擊屬性傷害，根據子彈數量可以射擊多次。$"="[HIGHLIGHT]: When activating a HIGHLIGHT, choose 1 of the 2 selected Persona sets and activate its HIGHLIGHT below (cooldown times for each HIGHLIGHT are calculated independently).\n[Mask of Mischief & Innocence]: Increase party's ATK by <color\=#FFFC40>$1</color> and DMG Bonus by <color\=#FFFC40>$2</color> for $3 turns.\n[Mask of Service & Admonition]: Restore party's HP by <color\=#FFFC40>$4</color> of Justine & Caroline's ATK + <color\=#FFFC40>$5</color>. Increase party's Max HP by <color\=#FFFC40>$6</color> for $7 turns.\n[Mask of Absurdity & Nonsense]: Deal Psy damage to 1 foe equal to <color\=#FFFC40>$8</color> of ATK, and Nuke damage equal to <color\=#FFFC40>$9</color> of ATK (1 hit each). Increase ATK by <color\=#FFFC40>$10</color> for Justine & Caroline and the ally with the highest ATK (prioritizing Assassins or Sweepers) for $11 turns.\n[Mask of Luck & Loss]: Deal Bless damage to all foes equal to <color\=#FFFC40>$12</color> of ATK, and deal Curse damage equal to <color\=#FFFC40>$13</color> of ATK (1 hit each). Increase Justine & Caroline's ATK by <color\=#FFFC40>$14</color> and Crit DMG by <color\=#FFFC40>$15</color> for $16 turns.\n[ONE MORE]: Deal Almighty damage to 1 foe.\nMelee Attack: Uses a melee weapon to deal light Phys damage to 1 foe.\nGun Attack: Deal light Gun damage to 1 foe. Can fire until out of ammo."
 r:"^『HIGHLIGHT』：{{A}}&{{B}}釋放HIGHLIGHT時，可以從攜帶的2組{{C}}中選擇一個對應的HIGHLIGHT發動。（HIGHLIGHT冷卻時間獨立計算）\n『頑皮與天真的面具』：使所有同伴攻擊力提升<color\=#FFFC40>(\d+\.\d+%)</color>、傷害提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『奉獻與警示的面具』：為所有同伴恢復相當於{{A}}&{{B}}攻擊力<color\=#FFFC40>(\d+\.\d+%)</color>\+<color\=#FFFC40>(\d+)</color>的生命值，並且使友方全體同伴最大生命值提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『荒謬與悖理的面具』：對1名敵人造成1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的念動屬性傷害和1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的核熱屬性傷害（該傷害可以發生暴擊），使自身和攻擊力最高的同伴（優先選擇支配/反抗同伴）的攻擊力提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『福果與禍因的面具』：對所有敵人造成1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的祝福屬性傷害和1次<color\=#FFFC40>(\d+\.\d+%)</color>攻擊力的詛咒屬性傷害（該傷害可以發生暴擊），自身攻擊力提升<color\=#FFFC40>(\d+\.\d+%)</color>、暴擊效果提升<color\=#FFFC40>(\d+\.\d+%)</color>，持續(\d+)回合。\n『ONE MORE』：對1名敵人造成萬能屬性傷害。\n近戰攻擊：使用近戰武器，對1名敵人造成物理屬性的少量傷害。\n槍械攻擊：使用槍械射擊1名敵人，每次向1名敵人射擊1發，造成射擊屬性傷害，根據子彈數量可以射擊多次。$"="[HIGHLIGHT]: When activating a HIGHLIGHT, choose 1 of the 2 selected Persona sets and activate its HIGHLIGHT below (cooldown times for each HIGHLIGHT are calculated independently).\n[Mask of Mischief & Innocence]: Increase party's ATK by <color\=#FFFC40>$1</color> and DMG Bonus by <color\=#FFFC40>$2</color> for $3 turns.\n[Mask of Service & Admonition]: Restore party's HP by <color\=#FFFC40>$4</color> of Justine & Caroline's ATK + <color\=#FFFC40>$5</color>. Increase party's Max HP by <color\=#FFFC40>$6</color> for $7 turns.\n[Mask of Absurdity & Nonsense]: Deal Psy damage to 1 foe equal to <color\=#FFFC40>$8</color> of ATK, and Nuke damage equal to <color\=#FFFC40>$9</color> of ATK (1 hit each, this damage can deal critical hits). Increase ATK by <color\=#FFFC40>$10</color> for Justine & Caroline and the ally with the highest ATK (prioritizing Assassins or Sweepers) for $11 turns.\n[Mask of Luck & Loss]: Deal Bless damage to all foes equal to <color\=#FFFC40>$12</color> of ATK, and deal Curse damage equal to <color\=#FFFC40>$13</color> of ATK (1 hit each, this damage can deal critical hits). Increase Justine & Caroline's ATK by <color\=#FFFC40>$14</color> and Crit DMG by <color\=#FFFC40>$15</color> for $16 turns.\n[ONE MORE]: Deal Almighty damage to 1 foe.\nMelee Attack: Uses a melee weapon to deal light Phys damage to 1 foe.\nGun Attack: Deal light Gun damage to 1 foe. Can fire until out of ammo."
@@ -3885,7 +3878,7 @@ r:"^{{A}}&{{B}}在場時，所有同伴傷害提升<color\=#0169ca>(\d+\.\d+%)</
 
 <color\=#66ccff>面具強度</color>=<color\=#66ccff>Desire Level</color>
 {{A}}&{{B}}的特色屬性，會影響釋放{{A}}&{{B}}技能部分效果的強度。=Influences the effects of certain skills based on stacks.
-<color\=#66ccff>技能效果增幅</color>=<color\=#66ccff>Skill Effect Amp</color>
+<color\=#66ccff>技能效果增幅</color>=<color\=#66ccff>Skill Amp</color>
 使{{A}}技能/戰鬥技巧中技能升級項的技能強度提升，該效果與其他加成效果獨立計算。對“受到角色屬性影響的效果”生效時，不會提升屬性的計入上限而直接對技能強度生效。=Increase the effects of skills/Thief Tactics that are increased when levelling up skills. This effect is calculated independently of other effects. For effects that influences the Phantom Thieves' stats, the stats increase cap will not be raised, but instead be applied directly as a skill effect.
 <color\=#66ccff>相貌</color>=<color\=#66ccff>Facade</color>
 {{A}}&{{B}}的特色資源，不同的相貌組合可以觸發技能『二元合一的面具』不同的效果。=The effects of [Two Masks as One] change depending on the combination of Facades gained.
@@ -4300,7 +4293,7 @@ r:"^<link\="s\|302"><u>『虛擬演唱會』</u></link>狀態下，所有同伴�
 {{A}}在戰鬥開始時，會更換背景音樂和戰鬥場景。戰鬥中{{A}}可以切換播放的歌曲，在不同的歌曲下釋放技能時會產生不同的效果。\n當{{A}}的技能處於可用狀態時，會自動切換1次播放的歌曲。\n自身已有對應<link\="s\|301"><u>『旋律』</u></link>時，若在對應『歌曲』下使用獲得增益效果時的對應技能，則會重新添加對應的增益效果。=At the start of and during battle, Miku can change the battle scenery and song playing during allies' turns, and her skill effects are enhanced based on the current song playing.\nWhen Miku's skills become available, the current song will automatically switch.\nWhen using [Feel the Beat] or [Clear Sound] on songs where Miku has already gained the corresponding <link\="s|301"><u>[Track]</u></link>, reapply the same additional effect.
 
 全息光幕=Hologram Screen
-r:"^{{A}}的<link\="s\|272"><u>技能效果增幅</u></link>提升(\d+%)。\n進入<link\="s\|302"><u>『虛擬演唱會』</u></link>時，清空同伴的HIGHLIGHT冷卻時間。\n<link\="s\|302"><u>『虛擬演唱會』</u></link>狀態下，使所有同伴的HIGHLIGHT/{{B}}傷害增幅提升(\d+%)，並且HIGHLIGHT能量和{{B}}能量的基礎自然回復量翻倍。$"="Increase Miku's <link\="s|272"><u>Skill Effect Amp</u></link> by $1.\nWhen <link\="s|302"><u>[Virtual Concert]</u></link> is activated, reset party's HIGHLIGHT cooldowns.\nWhen <link\="s|302"><u>[Virtual Concert]</u></link> is active, increase party's HIGHLIGHT/{{B}} DMG Amp by $2, and double their base HIGHLIGHT Energy and {{B}} Energy recovery."
+r:"^{{A}}的<link\="s\|272"><u>技能效果增幅</u></link>提升(\d+%)。\n進入<link\="s\|302"><u>『虛擬演唱會』</u></link>時，清空同伴的HIGHLIGHT冷卻時間。\n<link\="s\|302"><u>『虛擬演唱會』</u></link>狀態下，使所有同伴的HIGHLIGHT/{{B}}傷害增幅提升(\d+%)，並且HIGHLIGHT能量和{{B}}能量的基礎自然回復量翻倍。$"="Increase Miku's <link\="s|272"><u>Skill Amp</u></link> by $1.\nWhen <link\="s|302"><u>[Virtual Concert]</u></link> is activated, reset party's HIGHLIGHT cooldowns.\nWhen <link\="s|302"><u>[Virtual Concert]</u></link> is active, increase party's HIGHLIGHT/{{B}} DMG Amp by $2, and double their base HIGHLIGHT Energy and {{B}} Energy recovery."
 
 螢光之海=Blue-Green Sea
 r:"^進入<link\="s\|302"><u>『虛擬演唱會』</u></link>時，會添加所有『節奏之音』和『清亮之音』的增益效果，持續(\d+)回合。\n<link\="s\|302"><u>『虛擬演唱會』</u></link>狀態下，額外使友方同伴的總傷害增幅提升(\d+%)。$"="When <link\="s|302"><u>[Virtual Concert]</u></link> is activated, grant all effects of [Feel the Beat] and [Clear Sound] for $1 turns.\nWhen <link\="s|302"><u>[Virtual Concert]</u></link> is active, additionally increase party's Total DMG Amp by $2."
@@ -4564,3 +4557,51 @@ r:"^HIGHLIGHT效果提升：施放HIGHLIGHT後攻擊力額外提升(\d+%)，且�
 
 終將顯現的理想國=The Promised Ideal
 r:"^所有同伴的每層<link\="s\|313"><u>『不凋帷幕』</u></link>被打破或持續時間結束時，{{A}}的暴擊效果都將提升(\d+%)，最多疊加(\d+)層。\n{{A}}的HIGHLIGHT將可以暴擊且穿透提升(\d+%)。{{A}}施放『冥天流光』後將額外施放HIGHLIGHT，優先攻擊最後被『冥天流光』傷害過的敵人。$"="When an ally's <link\="s|313"><u>[Everlasting Veil]</u></link> stack breaks or the effect ends, increase {{A}}'s Crit DMG by $1. Stacks up to $2 times.\n{{A}}'s HIGHLIGHT can activate critical hits, increase HIGHLIGHT Pierce by $3. After using [Light of Dawn], activate a HIGHLIGHT (prioritize the foe attacked by [Light of Dawn])."
+
+----------
+Elizabeth
+----------
+{{A}}卡·獄炎=Laevateinn
+{{A}}卡·凍冰=Snowball
+{{A}}卡·迅雷=Mjolnir
+{{A}}卡·風暴=Gae Bolg
+{{A}}卡·瑞光=Voice of God
+{{A}}卡·怨恨=Tragic Death
+英雄的終幕=Heroic Finale
+妖精的終幕=Fae Finale
+無畏=Intrepid Attendant
+引導=Chasing Fate
+
+When dealing Almighty damage, increase DMG Bonus by 30%.
+For every 1% of DEF Down on the target, increase DMG Dealt by 0.5%; for every 1% of Elizabeth's Pierce, increase DMG Dealt by 1.15% (up to a maximum of 120% DMG Dealt).
+
+When dealing different attribute damage to foes, increase all allies' DMG Bonus by 6% for 3 turns. Stacks up to 6 times.
+
+電梯小姐=Elevator Attendant
+After obtaining Elizabeth, during battle, increase Wonder's skill and Thief Tactics levels by 1 (takes effect even when Elizabeth is not in battle).
+Elizabeth has 6 kinds of Persona Cards in her Deck, including [Laevateinn], [Snowball], [Mjolnir], [Gae Bolg], [Voice of God], and [Tragic Death]. At the start of turn, randomly draw 3 Cards according to specific rules, they count as that turn's Persona skill.
+[Voice of God] and [Tragic Death] are High-Tier Cards, after playing it, Elizabeth can play another Basic Card.
+When Elizabeth plays a Persona Card of a corresponding attribute, collect its [Element]. At the end of turn, if Elizabeth has a specific [Element] combination, she can activate [Heroic Finale] or [Fae Finale].
+
+在道路前方等待之人=The Waiting Stranger
+At the start of battle, additionally gain 4 [Shuffle].
+[Heroic Finale] and [Fae Finale] additionally increase all allies' Crit DMG by 30% for 2 turns.
+When drawing cards, guarantee 1 [Voice of God] or [Tragic Death].
+Can use [Voice of God] and [Tragic Death] without spending SP.
+
+出人意料的一面=Wild Side
+[Persona Cards] gain [Luminous]: When playing this card, gain 12% Skill Amp.
+After playing [Voice of God] or [Tragic Death], increase all allies DMG Bonus by 30% for 2 turns.
+
+委託的引導=Special Request
+
+自我的探求者=Seeker of the Self
+HIGHLIGHT Enhanced: Additionally increase all allies' DMG Dealt by 25% for 3 turns.
+
+成長的見證者=Witness to Growth
+
+盛大終幕=Grand Finale
+When this Awareness is unlocked, during battle, increase Wonder's skill and Thief Tactics levels by 1 (takes effect even when Elizabeth is not in battle).
+When activating [Heroic Finale] or [Fae Finale], activate both skills.
+When granting buffs from [Heroic Finale], if the effect has already been granted, increase all allies' Total DMG Amp by 20% for 2 turns.
+Increase [Fae Finale]'s Skill Damage by 30%.
