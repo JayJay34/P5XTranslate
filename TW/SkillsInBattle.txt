@@ -91,8 +91,12 @@ r:"^無法行動，持續(\d+)回合。$"="Unable to act for $1 turn."
 
 <color\=#66ccff>疾風屬性TECHNICAL</color>=<color\=#66ccff>Wind TECHNICAL</color>
 疾風屬性TECHNICAL=Wind TECHNICAL
+
 <color\=#66ccff>電擊屬性TECHNICAL</color>=<color\=#66ccff>Elec TECHNICAL</color>
 電擊屬性TECHNICAL=Elec TECHNICAL
+霆鳴=Thunderclap
+嵐霆=Storm Bolt
+
 <color\=#66ccff>念動屬性TECHNICAL</color>=<color\=#66ccff>Psy TECHNICAL</color>
 念動屬性TECHNICAL=Psy TECHNICAL
 <color\=#66ccff>核熱屬性TECHNICAL</color>=<color\=#66ccff>Nuke TECHNICAL</color>
@@ -116,12 +120,15 @@ r:"暈眩、遺忘、睡眠、狂怒、絕望、恐懼、混亂、洗腦，以�
 攻擊力大幅提高，防禦力大幅下降，強制執行普攻指令=Heavily increase ATK and decrease DEF, forced to use basic ATK
 
 r:"^部分火焰屬性技能對處於某些特定狀態的敵人，會造成額外的效果。\n火焰屬性技能對處於燃燒狀態的敵人造成TECHNICAL時，觸發『爆燃』，使技能傷害提升(\d+%)；\n火焰屬性技能對處於凍結狀態的敵人造成TECHNICAL時，觸發『冰灼』，有(\d+%)基礎機率使目標受到火焰/冰凍屬性傷害提升(\d+%)，持續(\d+)回合；\n火焰屬性技能對處於風襲狀態的敵人造成TECHNICAL時，觸發『颶焰』，額外造成(\d+)次基於目標最大生命值(\d+%)的火焰屬性傷害。$"="Some Fire skills have additional effects on foes with certain ailments.\nOn foes with Burn, activate [Backdraft]: Increase Skill Damage by $1.\nOn foes with Freeze, activate [Ice Burn]: $2 base chance to increase targets' Fire/Ice DMG Taken by $3 for $4 turns.\nOn foes with Windswept, activate [Hurricane Flame]: Deal bonus Fire damage equal to $6 of the target's Max HP ($5 time)."
+r:"^部分火焰屬性技能對處於某些特定狀態的敵人，會造成額外的效果。\n火焰屬性技能對處於燃燒狀態的敵人造成TECHNICAL時，觸發『爆燃』，使技能傷害提升(\d+%)；\n火焰屬性技能對處於凍結狀態的敵人造成TECHNICAL時，觸發『冰灼』，必定使目標受到火焰/冰凍屬性傷害提升(\d+%)，持續(\d+)回合；\n火焰屬性技能對處於風襲狀態的敵人造成TECHNICAL時，觸發『颶焰』，額外造成(\d+)次基於目標最大生命值(\d+%)的火焰屬性傷害\（不超過施加者攻擊力的(\d+%)\）。$"="Some Fire skills have additional effects on foes with certain ailments.\nOn foes with Burn, activate [Backdraft]: Increase Skill Damage by $1.\nOn foes with Freeze, activate [Ice Burn]: Increase targets' Fire/Ice DMG Taken by $2 for $3 turns.\nOn foes with Windswept, activate [Hurricane Flame]: Deal bonus Fire damage equal to $5 of the target's Max HP ($4 time, up to $6 of the activator's ATK)."
 r:"^火焰屬性技能對處於燃燒狀態的敵人造成TECHNICAL時，觸發『爆燃』，使技能傷害提升(\d+%)。$"="When activating Fire TECHNICAL on foes with Burn, activate [Backdraft]: Increase Skill Damage by $1."
 r:"^火焰屬性技能對處於凍結狀態的敵人造成TECHNICAL時，觸發『冰灼』，有(\d+%)基礎機率使目標受到火焰/冰凍屬性傷害提升(\d+%)，持續(\d+)回合。$"="When activating Fire TECHNICAL on foes with Freeze, activate [Ice Burn]: $1 base chance to increase targets' Fire/Ice DMG Taken by $2 for $3 turns."
 r:"^火焰屬性技能對處於凍結狀態的敵人造成TECHNICAL或冰凍屬性技能對處於燃燒狀態的敵人造成TECHNICAL時，觸發『冰灼』，有(\d+%)基礎機率使目標受到火焰/冰凍屬性傷害提升(\d+%)，持續(\d+)回合。$"="When activating Fire TECHNICAL on foes with Freeze or Ice TECHNICAL on foes with Burn, activate [Ice Burn]: $1 base chance to increase targets' Fire/Ice DMG Taken by $2 for $3 turns."
+r:"^火焰屬性技能對處於凍結狀態的敵人造成TECHNICAL或冰凍屬性技能對處於燃燒狀態的敵人造成TECHNICAL時，觸發『冰灼』，必定使目標受到火焰/冰凍屬性傷害提升(\d+%)，持續(\d+)回合。$"="When activating Fire TECHNICAL on foes with Freeze or Ice TECHNICAL on foes with Burn, activate [Ice Burn]: Increase targets' Fire/Ice DMG Taken by $1 for $2 turns."
 r:"^火焰屬性技能對處於風襲狀態的敵人造成TECHNICAL時，觸發『颶焰』，額外造成(\d+)次基於目標最大生命值(\d+%)的火焰屬性傷害。$"="When activating Fire TECHNICAL on foes with Windswept, activate [Hurricane Flame]: Deal bonus Fire damage equal to $2 of the target's Max HP ($1 time)."
 
 r:"^部分冰凍屬性技能對處於某些特定狀態的敵人，會造成額外的效果。\n冰凍屬性技能對處於觸電狀態的敵人造成TECHNICAL時，觸發『凜霆』，使技能傷害提升(\d+%)；\n冰凍屬性技能對處於燃燒狀態的敵人造成TECHNICAL時，觸發『冰灼』，有(\d+%)基礎機率使目標受到火焰/冰凍屬性傷害提升(\d+%)，持續(\d+)回合；\n冰凍屬性技能對處於凍結狀態的敵人造成TECHNICAL時，觸發『冰封』，有(\d+%)基礎機率使目標陷入冰封狀態，持續(\d+)回合。$"="Some Ice skills have additional effects on foes with certain ailments.\nOn foes with Shock, activate [Frigid Bold]: Increase Skill Damage by $1.\nOn foes with Burn, activate [Ice Burn]: $2 base chance to increase targets' Fire/Ice DMG Taken by $3 for $4 turns.\nOn foes with Freeze, activate [Ice Seal]: $5 base chance to inflict Ice Seal for $6 turn."
+r:"^部分冰凍屬性技能對處於某些特定狀態的敵人，會造成額外的效果。\n冰凍屬性技能對處於觸電狀態的敵人造成TECHNICAL時，觸發『凜霆』，使技能傷害提升(\d+%)；\n冰凍屬性技能對處於燃燒狀態的敵人造成TECHNICAL時，觸發『冰灼』，必定使目標受到火焰/冰凍屬性傷害提升(\d+%)，持續(\d+)回合；\n冰凍屬性技能對處於凍結狀態的敵人造成TECHNICAL時，觸發『冰封』，有(\d+%)基礎機率使目標陷入冰封狀態，持續(\d+)回合。$"="Some Ice skills have additional effects on foes with certain ailments.\nOn foes with Shock, activate [Frigid Bold]: Increase Skill Damage by $1.\nOn foes with Burn, activate [Ice Burn]: Increase targets' Fire/Ice DMG Taken by $2 for $3 turns.\nOn foes with Freeze, activate [Ice Seal]: $4 base chance to inflict Ice Seal for $5 turn."
 r:"^冰凍屬性技能對處於觸電狀態的敵人造成TECHNICAL時，觸發『凜霆』，使技能傷害提升(\d+%)$"="When activating Ice TECHNICAL on foes with Shock, activate [Frigid Bolt]: Increase Skill Damage by $1."
 r:"^冰凍屬性技能對處於燃燒狀態的敵人造成TECHNICAL時，觸發『冰灼』，有(\d+%)基礎機率使目標受到火焰/冰凍屬性傷害提升(\d+%)，持續(\d+)回合$"="When activating Ice TECHNICAL on foes with Burn, activate [Ice Burn]: $1 base chance to increase targets' Fire/Ice DMG Taken by $2 for $3 turns."
 r:"^冰凍屬性技能對處於凍結狀態的敵人造成TECHNICAL時，觸發『冰封』，有(\d+%)基礎機率使目標陷入冰封狀態，持續(\d+)回合。$"="When activating Ice TECHNICAL on foes with Freeze, activate [Ice Burn]: $1 base chance to inflict Ice Seal for $2 turn."
@@ -616,7 +623,7 @@ r:"^使<color\=#FFFF00>1名</color>同伴的傷害提升(\d+\.\d+%)，持續(\d+
 r:"^和<color\=#000000>律</color>$"="A<color\=#000000>t</color>tunement"
 和鳴=Harmony
 r:"^和<color\=#000000>鳴</color>$"="H<color\=#000000>a</color>rmony"
-r:"^弱點傷害永久提升(\d+\.\d+%)$"="Permanently increase Weak DMG by $1"
+r:"^弱點傷害永久提升(\d+(.\d+)?(%)?)$"="Permanently increase Weak DMG by $1"
 
 //norn
 r:"^使<color\=#FFFF00>所有</color>同伴獲得(\d+\.\d+%)攻擊力\+(\d+)的護盾，持續(\d+)回合，護盾受到傷害時有(\d+\.\d+%)基礎機率使傷害來源陷入風襲狀態。$"="Grant <color\=#FFFF00>all</color> allies $1 ATK + $2 Shield for $3 turns. There is a $4 base chance to inflict Windswept to the foe when the Shield took damage."
@@ -1383,7 +1390,6 @@ r:"^精力值消耗降低(\d+(.\d+)?(%)?)$"="Decrease SP cost by $1"
 r:"^速度提升(\d+(.\d+)?(%)?)$"="Increase Speed by $1"
 r:"^暴擊率提升(\d+(.\d+)?(%)?)$"="Increase Crit Rate by $1"
 r:"^所有角色暴擊率提升(\d+%)，暴擊效果提升(\d+%)$"="Increase Crit Rate by $1 and Crit DMG by $2"
-r:"^持續時間內，所有友方暴擊率提升(\d+(.\d+)?(%)?)$"="During this effect,\nincrease all allies' Crit Rate by $1"
 r:"^處於額外回合時，暴擊率提升(\d+%)，暴擊效果提升(\d+%)$"="On Extra Actions, increase Crit Rate by $1 and Crit DMG by $2"
 r:"^暴擊傷害提升(\d+(.\d+)?(%)?)$"="Increase Crit DMG by $1"
 r:"^暴擊效果提升(\d+(.\d+)?(%)?)$"="Increase Crit DMG by $1"
