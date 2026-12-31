@@ -937,7 +937,7 @@ r:"^確<color\=#ff0000ff>定</color>要前進嗎$"="P<color\=#ff0000ff>r</color>
 「<color\=#ff3b37>撤銷</color>」可撤回1步操作=[<color\=#ff3b37>Undo</color>] can undo 1 action
 「<color\=#ff3b37>重置</color>」可重置當前挑戰=[<color\=#ff3b37>Reset</color>] can reset the challenge
 超出可撤回步數上限=Exceeded the maximum number of undo steps
-<color\=#ff3b37>3 個及以上同色</color>方塊橫向或縱向連成一線；\n或<color\=#ff3b37> 4 個同色</color>方塊組成 2×2 方陣，即可「<color\=#ff3b37>引爆</color>」。\n可引爆的方塊頂部會<color\=#ff3b37>高亮</color>顯示。=<color\=#ff3b37>3+ same color</color> cubes in a horizontal/vertical line,\nor<color\=#ff3b37>4 same color</color> cubes in a 2×2 grid will [<color\=#ff3b37>Detonate</color>]\nThe tops of detonatable cubes are <color\=#ff3b37>highlighted</color>.
+<color\=#ff3b37>3 個及以上同色</color>方塊橫向或縱向連成一線；\n或<color\=#ff3b37> 4 個同色</color>方塊組成 2×2 方陣，即可「<color\=#ff3b37>引爆</color>」。\n可引爆的方塊頂部會<color\=#ff3b37>高亮</color>顯示。=<color\=#ff3b37>3+ same color</color> cubes in a horizontal/vertical line,\nor <color\=#ff3b37>4 same color</color> cubes in a 2×2 grid will [<color\=#ff3b37>Detonate</color>]\nThe tops of detonatable cubes are <color\=#ff3b37>highlighted</color>.
 「<color\=#ff3b37>引爆</color>」觸發方塊清除=[<color\=#ff3b37>Detonate</color>] to clear cubes
 <color\=#ff3b37>清除全部紅色方塊，視為遊戲成功</color>=<color\=#ff3b37>Clear all red cubes to win the game</color>
 <color\=#ff3b37>達成全部進度後，即可通過機關</color>=<color\=#ff3b37>Clear all stages to pass the mechanism</color>
@@ -1995,6 +1995,9 @@ r:"^恐<color\=#000000>慌</color>$"="T<color\=#000000>e</color>rrified"
 r:"^冰<color\=#000000>凍</color>屬性弱點$"="I<color\=#000000>c</color>e Weakness"
 無法行動，受到最終傷害大幅提升=Unable to act, \nheavily increase Final DMG Taken
 r:"^造成的最終傷害永久提升(\d+(.\d+)?(%)?)$"="Permanently increase Final DMG Dealt by $1"
+sr:"^<color\=#FF0000>(.*)</color>進入了恐慌狀態……$"="<color\=#FF0000>$1</color> inflicted with Terrified..."
+sr:"^<color\=#FF0000>(.*)</color>處於恐懼狀態，無法行動……$"="<color\=#FF0000>$1</color> is Terrified and can't move..."
+sr:"^<color\=#FF0000>(.*)</color>從恐慌異常狀態恢復了。$"="<color\=#FF0000>$1</color> recovered from Terrified!"
 
 ----------
 PALACE 7 ELITES
@@ -2064,6 +2067,7 @@ r:"^{{A}}、{{B}}存在時，受到最終傷害降低(\d+%)$"="When {{A}} or {{B
 {{A}}玩的很開心……={{A}} is happy...
 
 r:"^1、戰鬥開始時，{{C}}召喚{{A}}和{{B}}並會選擇其中的一位元惡魔，將其標記為「祭品」，並對其使用「獻祭」，抽取其生命值。除「祭品」外，{{C}}與剩下的惡魔擁有「亡者之帷幕」，受到的最終傷害降低(\d+%)。\n2、{{C}}每次使用「獻祭」都會使「祭品」失去一定比例的生命，並獲得(\d+)層「亡者之餘燼」。第一隻「祭品」被擊敗後，另一隻存活的惡魔會成為新的「祭品」。\n3、怪盜擊敗「祭品」時，{{C}}會對其發動「死亡宣告」，造成相當於該怪盜生命上限(\d+%)的傷害。若該怪盜在反擊後存活，則奪取{{C}}身上的全部「亡者之餘燼」。若其陣亡，則由己方攻擊力最高的存活怪盜獲得這些強化。\n4、「亡者之餘燼」會提高持有者造成的傷害。若擊敗「祭品」的怪盜被「死亡宣告」擊敗，其預計奪取的「亡者之餘燼」的也會轉移給己方攻擊力最高的存活怪盜。\n5、兩位惡魔均被擊敗後，{{C}}會在最後一次「死亡宣告」結算完畢後陷入眩暈，持續(\d+)回合。眩暈結束後，{{C}}會再次召喚{{A}}和{{B}}，並重新選定「祭品」。$"="1. At the start of the battle, {{C}} will {{A}} and {{B}} then select one of then as the [Offering] and use [Sacrifice] to drain its HP. Besides the [Offering], {{C}} and the remaining demon has [Veil of the Dead].\n[Veil of the Dead]: Decrease Final DMG Taken by $1.\n2. When {{C}} uses [Sacrifice], the [Offering] loses a certain percentage of its HP, then gain $2 [Embers of the Dead] stacks. After the first [Offering] is defeated, the other surviving demon becomes the new [Offering]. \n3. When a Thief defeats an [Offering], {{C}} will use [Death Decree] on them, dealing damage equal to $3 of that Thief's Max HP. If the Thief survived, they will take all [Embers of the Dead] from {{C}}. If they are defeated, the surviving Thief with the highest ATK will gain these buffs. \n4. [Embers of the Dead] will increase DMG Dealt.\n5. After both demons are defeated, {{C}} will enter Dizzy after using [Death Decree]. Lasts for $4 turns. After Dizzy, {{C}} will resummon {{A}} and {{B}} and reselect [Offering]."
+r:"^1、戰鬥開始時，{{C}}召喚{{A}}和{{B}}並會選擇其中的一位惡魔，將其標記為「祭品」，並對其使用「獻祭」，抽取其生命值。除「祭品」外，{{C}}與剩下的惡魔擁有「亡者之帷幕」，受到的最終傷害降低(\d+%)。\n2、{{C}}每次使用「獻祭」都會使「祭品」失去一定比例的生命，並獲得(\d+)層「亡者之餘燼」。第一隻「祭品」被擊敗後，另一隻存活的惡魔會成為新的「祭品」。\n3、怪盜擊敗「祭品」時，{{C}}會對其發動「死亡宣告」，造成相當於該怪盜生命上限(\d+%)的傷害。若該怪盜在反擊後存活，則奪取{{C}}身上的全部「亡者之餘燼」。若其陣亡，則由己方攻擊力最高的存活怪盜獲得這些強化。\n4、「亡者之餘燼」會提高持有者造成的傷害。若擊敗「祭品」的怪盜被「死亡宣告」擊敗，其預計奪取的「亡者之餘燼」的也會轉移給己方攻擊力最高的存活怪盜。\n5、兩位惡魔均被擊敗後，{{C}}會在最後一次「死亡宣告」結算完畢後陷入眩暈，持續(\d+)回合。眩暈結束後，{{C}}會再次召喚{{A}}和{{B}}，並重新選定「祭品」。$"="1. At the start of the battle, {{C}} will {{A}} and {{B}} then select one of then as the [Offering] and use [Sacrifice] to drain its HP. Besides the [Offering], {{C}} and the remaining demon has [Veil of the Dead].\n[Veil of the Dead]: Decrease Final DMG Taken by $1.\n2. When {{C}} uses [Sacrifice], the [Offering] loses a certain percentage of its HP, then gain $2 [Embers of the Dead] stacks. After the first [Offering] is defeated, the other surviving demon becomes the new [Offering]. \n3. When a Thief defeats an [Offering], {{C}} will use [Death Decree] on them, dealing damage equal to $3 of that Thief's Max HP. If the Thief survived, they will take all [Embers of the Dead] from {{C}}. If they are defeated, the surviving Thief with the highest ATK will gain these buffs. \n4. [Embers of the Dead] will increase DMG Dealt.\n5. After both demons are defeated, {{C}} will enter Dizzy after using [Death Decree]. Lasts for $4 turns. After Dizzy, {{C}} will resummon {{A}} and {{B}} and reselect [Offering]."
 亡者之帷幕=Veil of the Dead
 受到的傷害顯著降低=Heavily decrease DMG Taken
 亡者之餘燼=Embers of the Dead
@@ -2257,6 +2261,7 @@ r:"^心相能量充滿(\d+)層時，自動觸發『惡慾迸發』$"="When Aspec
 r:"^心相能量充滿(\d+)層時，自動觸發『惡欲迸發』$"="When Aspect Energy reaches $1 stacks, automatically activate [Evil Eruption]"
 心相庇佑=Aspect Protection
 積怨=Resentment
+即將被洗腦，受到護盾效果或治療效果後可移除此狀態=About to be brainwashed, \nremove this after receiving a Shield/Heal
 
 r:"^白<color\=#000000>之</color>刻印$"="E<color\=#000000>n</color>grave of White"
 r:"^白<color\=#000000>之</color>刻印：單傷$"="E<color\=#000000>n</color>grave of White: Single-Target"
@@ -2279,6 +2284,7 @@ sr:"^<color\=#FF0000>(.*)</color>進入了虛弱狀態……$"="<color\=#FF0000>
 sr:"^<color\=#FF0000>(.*)</color>處於虛弱狀態，無法行動……$"="<color\=#FF0000>$1</color> can't act!"
 sr:"^<color\=#FF0000>(.*)</color>從虛弱異常狀態恢復了。$"="<color\=#FF0000>$1</color> recovered from Weaken!"
 sr:"^<color\=#FF0000>(.*)</color>正在蓄力，下次回合造成的最終傷害提升……$"="<color\=#FF0000>$1</color> is charging, heavily increase next turn's Final DMG..."
+sr:"^<color\=#FF0000>(.*)</color>被鎖定，即將被洗腦！！$"="<color\=#FF0000>$1</color> is about to be brainwashed!!"
 
 ----------
 CROSS FATE PALACE (CF) (COLLAB)
@@ -4217,6 +4223,53 @@ r:"^木<color\=#000000>內</color>的氣勢值上限提高$"="M<color\=#000000>o
 r:"^氣<color\=#000000>勢</color>值降低$"="M<color\=#000000>o</color>mentum Down"
 r:"^木<color\=#000000>內</color>，未嘗一敗$"="U<color\=#000000>n</color>defeated"
 r:"^木<color\=#000000>內</color>，王牌投手$"="A<color\=#000000>c</color>e Pitcher"
+
+1、{{B}}初始擁有一定層數的「邪龍之鱗」。{{B}}在存在「邪龍之鱗」時，獲得高額的最終傷害減免。\n每當{{B}}受到1次傷害時將扣除1層「邪龍之鱗」；且受到其在本場戰鬥中尚未受到過的適應性傷害時，額外扣除1層「邪龍之鱗」。\n2、{{B}}當「邪龍之鱗」層數全部消失時將會陷入沉睡，並暴露出守護{{A}}。當守護{{A}}被擊殺時，{{B}}將立即甦醒。\n且擊殺者將會獲得「邪龍{{A}}」：造成最終傷害提升並免疫來自{{B}}的傷害。但如果{{B}}被打醒，守護{{A}}則會逃走。\n3、{{B}}甦醒後將會相當狂暴。請注意從它狂怒的進攻中生存下來。=1. At the start of battle, {{B}} has a set amount of [Wyrmscale] stacks. When Fafnir has [Wyrmscale] stacks, it gains heavy Final DMG RES.\nWhen {{B}} takes 1 hit of damage, it loses 1 [Wyrmscale] stack. If it takes damage from an attribute it has not taken damage from, it loses 1 bonus stack.\n2. When {{B}} loses all [Wyrmscale] stacks, it will fall asleep, and the {{A}} will appear. When {{B}} takes damage from attacks or when the {{A}} is defeated, grant the Thief who defeated it [Wyrm's {{A}}]: Increase Final DMG Dealt and gain immunity to damage from {{B}}.\n3. When {{B}} wakes up, it will enter Frenzy.
+被擊殺後將給予擊殺者「邪龍{{A}}」：最終傷害提升且免疫來自{{B}}的傷害=When this is defeated, grant the Thief who defeated it [Wyrm's {{A}}]: Increase Final DMG Dealt and gain immunity to damage from {{B}}
+殘鱗激怒=Scale Fury
+邪龍之怒的傷害受龍鱗層數的影響提升=Increase Wyrm's Fury damage based on the number of Wyrmscale stacks
+重鱗壁壘=Scale Bulwark
+r:"^{{A}}的邪龍之鱗提升至(\d+)層，且存在時最終受到傷害減免提升至(\d+%)$"="Increase {{A}}'s [Wyrmscale] to $1 stacks. While {{A}} has [Wyrmscale], increase its Final DMG RES to $2"
+邪藏倏逝=Hidden Malice
+r:"^邪龍{{A}}有效時間縮減至(\d+)回合$"="Decrease Wyrm's {{A}} duration to $1 turns"
+極鱗絕壁=Ultimate Scales
+r:"^{{A}}的邪龍之鱗進一步提升至(\d+)層，且存在時最終受到傷害減免提升至(\d+%)$"="Increase {{A}}'s [Wyrmscale] to $1 stacks. While {{A}} has [Wyrmscale], increase its Final DMG RES to $2"
+防彈堅鱗=Bulletproof Scales
+{{A}}的射擊適應性將變為無效，但受到萬能屬性傷害時額外扣除1層邪龍之鱗=Change {{A}}'s Gun affinity to Null. When {{A}} takes Almighty damage, it loses 1 [Wyrmscale]
+蓄鱗增勢=Scaling Momentum
+r:"^{{A}}存在邪龍之鱗時，每個回合結束時使自身最終造成傷害提升(\d+%)，最終受到傷害降低(\d+%)$"="When {{A}} has [Wyrmscale], at the end of each turn, increase its Final DMG Dealt by $1 and decrease its Final DMG Taken by $2"
+
+守護{{A}}={{A}} Guardian
+邪龍之鱗=Wyrmscale
+r:"^邪<color\=#000000>龍</color>之鱗$"="W<color\=#000000>y</color>rmscale"
+存在時，獲得高額最終傷害減免且免疫死亡=When this is active, gain heavy Final DMG RES and Null Death
+r:"^免疫死亡且最終受到傷害降低(\d+%)$"="Nullify Death and decrease Final DMG Taken by $1"
+邪龍{{A}}=Wyrm's {{A}}
+r:"^邪<color\=#000000>龍</color>{{A}}$"="W<color\=#000000>y</color>rm's {{A}}"
+r:"^最終造成傷害提升(\d+%)，且免疫來自{{A}}的傷害$"="Increase Final DMG Dealt by $1, \nnullify damage from {{A}}"
+邪龍凝視=Wyrm's Gaze
+r:"^邪<color\=#000000>龍</color>凝視$"="W<color\=#000000>y</color>rm's Gaze"
+r:"^使1名敵人承受最終傷害提升(\d+%)。優先對攻擊力最高的敵人施放。$"="Increase 1 foe's Final DMG Taken by $1. Prioritize the foe with the highest ATK."
+邪龍之怒=Wyrm's Fury
+對所有敵人造成高額物理傷害。邪龍之鱗層數越少，該傷害越高。=Deal heavy Phys damage to all foes. Increase this skill's damage when the number of [Wyrmscale] is lower.
+龍鱗再生=Wyrmscale Regeneration
+r:"^恢復(\d+)層邪龍之鱗，並回復生命上限(\d+%)的生命值。$"="Restore $1 [Wyrmscale] stacks, and restore $2 of Max HP."
+邪龍星群=Wyrm's Asterism
+r:"^消耗自身(\d+%)最大生命值對所有敵人造成高額核熱屬性傷害。$"="Spend $1 of user's Max HP to deal heavy Nuke damage to all foes."
+邪龍咆哮=Wyrm's Bellow
+使自身最終造成傷害大幅提高。=Heavily increase user's Final DMG Dealt.
+龍鱗起=Wyrm's Rebellion
+獲得一定層數的龍鱗。=Gain a certain number of [Wyrmscale] stacks.
+沉睡=Sleep
+r:"^沉<color\=#000000>睡</color>$"="S<color\=#000000>l</color>eep"
+邪龍破綻=Wyrm's Rending
+r:"^最終受到萬能傷害提升(\d+(.\d+)?(%)?)$"="Increase Almighty Final DMG Taken by $1"
+
+sr:"^<color\=#FF0000>(.*)</color>正在被(.*)惡狠狠地注視著……$"="$2 is staring at <color\=#FF0000>$1</color>!"
+sr:"^<color\=#FF0000>(.*)</color>失去了全部龍鱗，陷入了沉睡…...$"="<color\=#FF0000>$1</color> lost all [Wyrmscales] and fell asleep!"
+sr:"^<color\=#FF0000>(.*)</color>獲得了邪龍(.*)！$"="<color\=#FF0000>$1</color> gained Wyrm's $2!"
+sr:"^<color\=#FF0000>(.*)</color>從沉睡中醒來了！$"="<color\=#FF0000>$1</color> woke up!"
+sr:"^<color\=#FF0000>(.*)</color>最終造成傷害大幅提升了……$"="<color\=#FF0000>$1</color> heavy Final DMG Up!"
 
 ----------
 Sea of Souls Trials (SoS)
